@@ -2,33 +2,33 @@
 {
     "version": "19.0.2.1.3",
     "name": "BigCommerce Connector for Odoo",
-    "summary": "Import BigCommerce orders, products and customers into Odoo, sync stock one way, export shipments with tracking, with webhooks and an exception queue.",
+    "summary": "BigCommerce Odoo integration (Big Commerce connector): orders, products and customers flow into Odoo, stock stays in step, and tracking goes back to your store.",
     "description": """
-BigCommerce Connector
-=====================
+    BigCommerce Connector
+    =====================
 
-* Incremental, idempotent order import (orders modified since the last run) as Odoo sales orders,
-  with shipping, discounts, coupons and status-based confirmation/cancellation.
-* Product import with BigCommerce options as Odoo attributes and variants; export of new or changed
-  goods; category import; customer import and export (customers of the connector company only).
-* Inventory sync in the direction of the chosen inventory master (traceable inventory adjustments on
-  import; only changed quantities on export).
-* Shipment export per validated delivery (partial deliveries included, exactly once).
-* Authenticated webhooks with re-delivery protection, back-off retries and a rejected-callback trace.
-* Exception queue (failed imports/exports, total or currency mismatch, unmatched products) with
-  one-click re-sync; sync logs with automatic purge; dashboard.
-* Three roles (read-only user, manager, administrator), credentials visible to administrators only,
-  multi-company record rules.
+    * Incremental, idempotent order import (orders modified since the last run) as Odoo sales orders,
+    with shipping, discounts, coupons and status-based confirmation/cancellation.
+    * Product import with BigCommerce options as Odoo attributes and variants; export of new or changed
+    goods; category import; customer import and export (customers of the connector company only).
+    * Inventory sync in the direction of the chosen inventory master (traceable inventory adjustments on
+    import; only changed quantities on export).
+    * Shipment export per validated delivery (partial deliveries included, exactly once).
+    * Authenticated webhooks with re-delivery protection, back-off retries and a rejected-callback trace.
+    * Exception queue (failed imports/exports, total or currency mismatch, unmatched products) with
+    one-click re-sync; sync logs with automatic purge; dashboard.
+    * Three roles (read-only user, manager, administrator), credentials visible to administrators only,
+    multi-company record rules.
 
-Tested on Odoo 19 Community against mocked BigCommerce API responses only; see the README.
+    Tested on Odoo 19 Community against mocked BigCommerce API responses only; see the README.
     """,
     "category": "eCommerce",
     "author": "SDLC Corp",
     "maintainer": "SDLC Corp",
     "website": "https://sdlccorp.com/products/bigcommerce-odoo-connector/",
-    "support": "sales@sdlccorp.com",
+    "support": "support@sdlccorp.com",
     "license": "OPL-1",
-    "price": 19.99,
+    "price": 149.00,
     "currency": "USD",
     "depends": [
         "base",
