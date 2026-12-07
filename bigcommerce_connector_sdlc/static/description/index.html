@@ -1,2013 +1,427 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BigCommerce Odoo Connector</title>
+<section class="container" style="padding-top: 16px; padding-bottom: 32px; color: #1f2937;">
 
-    <!-- LOCAL PREVIEW ONLY - Odoo's sanitizer strips <head>, <link>, <meta> on upload.
-         Bootstrap 4 + Font Awesome 4 are preloaded by Odoo on apps.odoo.com. -->
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <div class="text-center" style="padding: 10px 0 18px 0; border-bottom: 1px solid #e5e7eb;">
+    <a href="#bc-overview" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">Overview</a>
+    <a href="#bc-features" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">Features</a>
+    <a href="#bc-workflow" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">How it works</a>
+    <a href="#bc-screens" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">Screenshots</a>
+    <a href="#bc-specs" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">Specs</a>
+    <a href="#bc-news" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">What's new</a>
+    <a href="#bc-faq" style="display: inline-block; padding: 6px 12px; color: #0c0b1d; font-size: 15px; font-weight: 600; text-decoration: none;">FAQ</a>
+    <a href="#bc-support" style="display: inline-block; padding: 6px 12px; color: #3d5afe; font-size: 15px; font-weight: 700; text-decoration: none;"><i class="fa fa-envelope" style="margin-right: 6px;"></i>Support</a>
+  </div>
 
-    <!-- Optional: uncomment ONLY for local icon preview (FA4 CDN). Strip before upload. -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-</head>
-
-<body>
-
-<!--
-  ===========================================================================
-  Odoo Apps Store - Module Description Page
-  Path: static/description/index.html
-  ===========================================================================
--->
-
-<div class="container" style="max-width: 1800px; padding-top: 24px; padding-bottom: 24px;">
-
-  <!-- ============================================================
-       SECTION 1: HERO
-       ============================================================ -->
-
-  <!-- ===== Top header strip - single centered row (all items grouped together) ===== -->
-  <div style="background-color: #ffffff; border-bottom: 1px solid #e5e7eb; padding: 16px 20px">
-    <div class="text-center" style="padding: 6px 0;">
-
-      <a href="#overview" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-info-circle" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>Overview
+  <div id="bc-overview" class="row g-4 align-items-center" style="padding: 48px 0 40px 0;">
+    <div class="col-12 col-lg-6">
+      <div style="margin-bottom: 20px;">
+        <span class="d-inline-block" style="background-color: #eef2ff; color: #1e3a8a; border: 1px solid #c7d2fe; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.5px; margin: 0 6px 6px 0;">
+          <img src="odoo_partner.png" alt="Official Odoo Partner" height="20" style="vertical-align: middle; margin-right: 8px;"/>OFFICIAL ODOO PARTNER
+        </span>
+        <span class="d-inline-block" style="background-color: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 700; margin: 0 0 6px 0;">
+          <i class="fa fa-check-circle" style="margin-right: 6px;"></i>Built for Odoo 17
+        </span>
+      </div>
+      <h1 style="font-size: 40px; font-weight: 800; line-height: 1.15; color: #0c0b1d; margin: 0 0 18px 0;">Stop copying orders from BigCommerce into Odoo.</h1>
+      <p style="font-size: 18px; line-height: 1.6; color: #4b5563; margin: 0 0 20px 0;">Your BigCommerce orders show up in Odoo on their own. Paid orders are confirmed for you. Stock stays in step with the system you choose.</p>
+      <p style="font-size: 15px; line-height: 1.9; color: #374151; margin: 0 0 24px 0;">
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>No more typing orders twice<br/>
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>No duplicate orders<br/>
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>No extra paid apps to buy
+      </p>
+      <a href="mailto:support@sdlccorp.com?subject=BigCommerce%20Connector%20for%20Odoo%2017" style="display: inline-block; background-color: #3d5afe; color: #ffffff; border: 2px solid #3d5afe; border-radius: 999px; padding: 12px 26px; font-size: 15px; font-weight: 700; text-decoration: none; margin: 0 8px 10px 0;">
+        <i class="fa fa-envelope" style="margin-right: 8px;"></i>Ask us a question
       </a>
-      <a href="#key-features" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-th-large" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>Features
+      <a href="#bc-screens" style="display: inline-block; background-color: #ffffff; color: #3d5afe; border: 2px solid #c7d2fe; border-radius: 999px; padding: 12px 24px; font-size: 15px; font-weight: 700; text-decoration: none; margin: 0 0 10px 0;">
+        Take the tour <i class="fa fa-arrow-right" style="margin-left: 6px;"></i>
       </a>
-      <a href="#features" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-image" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>Screenshots
-      </a>
-      <a href="#why-us" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-star" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>Why Us
-      </a>
-      <a href="#support" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-life-ring" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>Support
-      </a>
-      <a href="#faqs" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-question-circle" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>FAQs
-      </a>
-      <a href="#releases" style="display: inline-block; color: #0c0b1d; font-weight: 600; padding: 8px 12px; text-decoration: none; font-size: 16px; vertical-align: middle;">
-        <i class="fa fa-history" style="vertical-align: middle; margin-right: 6px; color: #3d5afe;"></i>Releases
-      </a>
-
-      <!-- Subtle divider between nav links and CTA -->
-      <span style="display: inline-block; width: 1px; height: 28px; background-color: #e5e7eb; vertical-align: middle; margin: 0 14px;"></span>
-
-      <a href="tel:+14155940097" style="display: inline-block; background-color: #3d5afe; color: #ffffff; padding: 8px 16px; border-radius: 30px; font-weight: 700; text-decoration: none; font-size: 14px; vertical-align: middle;">
-        <i class="fa fa-phone" style="margin-right: 6px;"></i>+1 (415) 594-0097
-      </a>
-
+    </div>
+    <div class="col-12 col-lg-6 text-center">
+      <img src="hero_flow.gif" alt="How orders, products, customers and stock move between BigCommerce and Odoo" class="img-fluid" style="border: 1px solid #dbe3ff; border-radius: 20px;"/>
     </div>
   </div>
 
-  <!-- ============================================================
-       NEW HERO SECTION - premium composition
-       Left: typography hierarchy with eyebrow + huge headline +
-             subtitle + feature pills + CTAs + trust footer.
-       Right: vertical stack of 3 composed PNG elements
-             (notification badge + dashboard mockup + rating badge).
-
-       FILES NEEDED in description folder:
-         - hero_notif.png      (320x90 - top notification badge)
-         - hero_dashboard.png  (720x540 - main dashboard mockup)
-         - hero_rating.png     (320x90 - bottom rating badge)
-         - trophy.png, star.png  (already in folder)
-
-       PLACEHOLDERS / VERIFY:
-         - Trust numbers (5.0, 200+, 8+ years)
-         - Feature pills - adjust to match your real differentiators
-         - Headline copy
-
-       All CSS used here is empirically confirmed-working on your Odoo
-       render. No gradients, no position:absolute, no shorthand bg.
-       ============================================================ -->
-
-  <div style="background-color: #0c0b1d; padding: 64px 32px; border-radius: 18px; margin-bottom: 32px;">
-
-    <div class="row" style="margin: 0;">
-
-      <!-- ========== LEFT: typography ========== -->
-      <div class="col-md-7" style="padding: 12px 24px;">
-
-        <!-- Eyebrow award tag -->
-        <div style="margin-bottom: 24px;">
-          <span style="display: inline-block; background-color: #0f1638; color: #9db2ff; padding: 8px 16px; border-radius: 30px; font-size: 11px; font-weight: 800; letter-spacing: 2px; border: 1px solid #243a8f;">
-            <i class="fa fa-trophy" style="margin-right: 8px; color: #9db2ff;"></i>BEST ERP IMPLEMENTATION PARTNER &middot; 2026
-          </span>
-        </div>
-
-        <!-- Massive headline -->
-        <h1 style="font-size: 60px; font-weight: 800; color: #ffffff; margin: 0 0 22px 0; line-height: 1.05; letter-spacing: -1px;">
-          Connect <span style="color: #3d5afe;">BigCommerce</span><br/>
-          to Odoo. <span style="color: #9db2ff;">Forever.</span>
-        </h1>
-
-        <!-- Subtitle -->
-        <p style="font-size: 18px; color: #aab9ff; line-height: 1.55; margin: 0 0 28px 0; max-width: 580px;">
-          Real-time bidirectional sync of orders, customers, products, inventory and pricing - built for production stores doing serious volume.
-        </p>
-
-        <!-- Feature pills (4 quick differentiators) -->
-        <div style="margin-bottom: 32px;">
-          <span style="display: inline-block; background-color: #0f1638; color: #e4eaff; padding: 8px 14px; border-radius: 30px; font-size: 12px; font-weight: 700; margin-right: 8px; margin-bottom: 8px; border: 1px solid #243a8f;">
-            <i class="fa fa-check" style="margin-right: 6px; color: #3d5afe;"></i>Real-time webhook sync
-          </span>
-          <span style="display: inline-block; background-color: #0f1638; color: #e4eaff; padding: 8px 14px; border-radius: 30px; font-size: 12px; font-weight: 700; margin-right: 8px; margin-bottom: 8px; border: 1px solid #243a8f;">
-            <i class="fa fa-check" style="margin-right: 6px; color: #3d5afe;"></i>10-hour expert setup
-          </span>
-          <span style="display: inline-block; background-color: #0f1638; color: #e4eaff; padding: 8px 14px; border-radius: 30px; font-size: 12px; font-weight: 700; margin-right: 8px; margin-bottom: 8px; border: 1px solid #243a8f;">
-            <i class="fa fa-check" style="margin-right: 6px; color: #3d5afe;"></i>Full audit logs
-          </span>
-          <span style="display: inline-block; background-color: #0f1638; color: #e4eaff; padding: 8px 14px; border-radius: 30px; font-size: 12px; font-weight: 700; margin-right: 8px; margin-bottom: 8px; border: 1px solid #243a8f;">
-            <i class="fa fa-check" style="margin-right: 6px; color: #3d5afe;"></i>Multi-store ready
-          </span>
-        </div>
-
-        <!-- CTAs -->
-        <div style="margin-bottom: 28px;">
-          <a href="#features" style="display: inline-block; background-color: #3d5afe; color: #ffffff; padding: 16px 32px; border-radius: 30px; font-weight: 700; text-decoration: none; font-size: 15px; margin-right: 12px; margin-bottom: 12px;">
-            See It in Action <i class="fa fa-arrow-right" style="margin-left: 8px;"></i>
-          </a>
-          <a href="tel:+14155940097" style="display: inline-block; background-color: #0f1638; color: #ffffff; padding: 14px 28px; border-radius: 30px; font-weight: 700; text-decoration: none; font-size: 15px; border: 2px solid #243a8f; margin-bottom: 12px;">
-            <i class="fa fa-phone" style="margin-right: 8px;"></i>Talk to an Expert
-          </a>
-        </div>
-
-        <!-- Trust footer line (tech-trust complement to brand-trust eyebrow) -->
-        <div style="color: #7c89c4; font-size: 13px; line-height: 1.55;">
-          <i class="fa fa-check-circle" style="margin-right: 6px; color: #3d5afe;"></i>Works with Odoo 16, 17 &amp; 18 &nbsp;&middot;&nbsp; By SDLC Corp since 2018
-        </div>
-
+  <div style="background-color: #0f1638; border-radius: 20px; padding: 32px 20px; margin-bottom: 64px;">
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-4 col-lg-2">
+        <div style="font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.1;">5</div>
+        <div style="font-size: 13px; color: #c7d2fe; font-weight: 600; margin-top: 6px;">things it syncs</div>
       </div>
-
-      <!-- ========== RIGHT: real product screenshot in a branded frame ========== -->
-      <div class="col-md-5" style="padding: 12px 16px;">
-
-        <!-- Top: "order synced" notification pill (CSS, on-brand) -->
-        <div style="text-align: right; margin-bottom: 14px;">
-          <span style="display: inline-block; background-color: #ffffff; color: #34313F; padding: 10px 16px; border-radius: 30px; font-size: 13px; font-weight: 700; box-shadow: 0 6px 20px rgba(0,0,0,0.25);">
-            <i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>New BigCommerce order synced to Odoo
-          </span>
-        </div>
-
-        <!-- Center: real dashboard screenshot in a browser-style frame -->
-        <div style="background-color: #ffffff; border-radius: 14px; padding: 0; overflow: hidden; box-shadow: 0 18px 50px rgba(0,0,0,0.35);">
-          <div style="background-color: #34313F; padding: 10px 14px;">
-            <span style="display: inline-block; width: 11px; height: 11px; background-color: #ff5f57; border-radius: 50%; margin-right: 6px; vertical-align: middle;"></span>
-            <span style="display: inline-block; width: 11px; height: 11px; background-color: #febc2e; border-radius: 50%; margin-right: 6px; vertical-align: middle;"></span>
-            <span style="display: inline-block; width: 11px; height: 11px; background-color: #28c840; border-radius: 50%; vertical-align: middle;"></span>
-            <span style="color: #c9d4ff; font-size: 11px; font-weight: 600; margin-left: 12px; vertical-align: middle;">Odoo &middot; BigCommerce Connector</span>
-          </div>
-          <img src="Dashboard.png" alt="BigCommerce Odoo sync dashboard" style="width: 100%; height: auto; display: block;"/>
-        </div>
-
-        <!-- Bottom: rating pill (CSS, on-brand) -->
-        <div style="text-align: left; margin-top: 14px;">
-          <span style="display: inline-block; background-color: #ffffff; color: #34313F; padding: 10px 16px; border-radius: 30px; font-size: 13px; font-weight: 700; box-shadow: 0 6px 20px rgba(0,0,0,0.25);">
-            <i class="fa fa-star" style="color: #3d5afe; margin-right: 4px;"></i>
-            <i class="fa fa-star" style="color: #3d5afe; margin-right: 4px;"></i>
-            <i class="fa fa-star" style="color: #3d5afe; margin-right: 4px;"></i>
-            <i class="fa fa-star" style="color: #3d5afe; margin-right: 4px;"></i>
-            <i class="fa fa-star" style="color: #3d5afe; margin-right: 8px;"></i>Trusted by BigCommerce merchants
-          </span>
-        </div>
-
+      <div class="col-6 col-md-4 col-lg-2">
+        <div style="font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.1;">6</div>
+        <div style="font-size: 13px; color: #c7d2fe; font-weight: 600; margin-top: 6px;">automatic jobs</div>
       </div>
-
-    </div>
-
-  </div>
-
-
-  <!-- ===== Demo CTA hero zone ===== -->
-  
-  <div id="overview" style="background-color: #eef3ff; padding: 56px 24px; scroll-margin-top: 120px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div class="text-center" style="margin-bottom: 36px;">
-      <h2 style="font-size: 38px; font-weight: 800; color: #0c0b1d; margin: 0; line-height: 1.2;">
-        Book Your <span style="color: #3d5afe;">Personalised Demo</span> Right Away
-      </h2>
-    </div>
-
-    <!-- ===== Award banner - sparkles removed (position:absolute stripped on Odoo);
-                            using HTML height="48" on logos (max-height stripped on <img>) ===== -->
-    <div style="margin: 0 auto 40px auto; max-width: 1100px; background-color: #0f1638; border-radius: 14px; padding: 26px 28px">
-      <div class="row" style="margin: 0;">
-
-        <!-- Left: paired logos -->
-        <div class="col-md-4 text-center" style="padding: 8px 6px;">
-          <img src="odoo_partner.png" alt="Odoo Partner" height="48" style="vertical-align: middle;"/>
-          <span style="display: inline-block; width: 1px; height: 40px; background-color: #aab9ff; vertical-align: middle; margin: 0 18px;"></span>
-          <img src="SDLC Corp.png.png" alt="SDLC Corp" height="48" style="vertical-align: middle;"/>
-        </div>
-
-        <!-- Right: trophy + stars + headline -->
-        <div class="col-md-8" style="padding: 4px 6px;">
-          <img src="trophy.png" alt="" height="64" style="vertical-align: middle; margin-right: 18px;"/>
-          <div style="display: inline-block; vertical-align: middle;">
-            <!-- 5 star row -->
-            <div style="margin-bottom: 6px;">
-              <img src="star.png" alt="" height="14" style="margin-right: 3px;"/>
-              <img src="star.png" alt="" height="14" style="margin-right: 3px;"/>
-              <img src="star.png" alt="" height="14" style="margin-right: 3px;"/>
-              <img src="star.png" alt="" height="14" style="margin-right: 3px;"/>
-              <img src="star.png" alt="" height="14"/>
-            </div>
-            <!-- Title text -->
-            <div style="color: #ffffff; font-weight: 700; font-size: 18px; line-height: 1.35;">
-              Best ERP Implementation Partner <span style="color: #9db2ff;">(Odoo) India 2026</span>
-            </div>
-          </div>
-        </div>
-
+      <div class="col-6 col-md-4 col-lg-2">
+        <div style="font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.1;">5 min</div>
+        <div style="font-size: 13px; color: #c7d2fe; font-weight: 600; margin-top: 6px;">to pick up store events</div>
       </div>
-    </div>
-
-    <div class="row" style="max-width: 1600px; margin: 0 auto 48px auto;">
-
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #e4eaff; border-radius: 16px; padding: 24px; text-align: center; border: 2px solid #9db2ff">
-          <div style="margin-bottom: 16px; font-weight: 700; color: #0c0b1d; font-size: 16px;">
-            <i class="fa fa-envelope" style="color: #3d5afe; margin-right: 8px;"></i>Connect Via Email
-          </div>
-          <img src="sdlccorp_contact_qr.png" alt="Email QR code" style="width: 100%; max-width: 200px; height: auto; background-color: #ffffff; padding: 8px; border-radius: 8px;"/>
-        </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div style="font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.1;">2</div>
+        <div style="font-size: 13px; color: #c7d2fe; font-weight: 600; margin-top: 6px;">user roles</div>
       </div>
-
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #eaefff; border-radius: 16px; padding: 24px; text-align: center; border: 2px solid #c9d4ff">
-          <div style="margin-bottom: 16px; font-weight: 700; color: #0c0b1d; font-size: 16px;">
-            <i class="fa fa-whatsapp" style="color: #3d5afe; margin-right: 8px;"></i>Connect Via WhatsApp
-          </div>
-          <img src="whats app.png" alt="WhatsApp QR code" style="width: 100%; max-width: 200px; height: auto; background-color: #ffffff; padding: 8px; border-radius: 8px;"/>
-        </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div style="font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.1;">1</div>
+        <div style="font-size: 13px; color: #c7d2fe; font-weight: 600; margin-top: 6px;">AI assistant built in</div>
       </div>
-
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #f4f7ff; border-radius: 16px; padding: 24px; text-align: center; border: 2px solid #9db2ff">
-          <div style="margin-bottom: 16px; font-weight: 700; color: #0c0b1d; font-size: 16px;">
-            <i class="fa fa-calendar" style="color: #3d5afe; margin-right: 8px;"></i>Book A Meeting
-          </div>
-          <img src="Meeting.png" alt="Meeting QR code" style="width: 100%; max-width: 200px; height: auto; background-color: #ffffff; padding: 8px; border-radius: 8px;"/>
-        </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div style="font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.1;">0</div>
+        <div style="font-size: 13px; color: #c7d2fe; font-weight: 600; margin-top: 6px;">extra apps to buy</div>
       </div>
-
-    </div>
-
-    <div class="text-center" style="max-width: 780px; margin: 0 auto;">
-      <h2 style="font-size: 46px; font-weight: 800; color: #0c0b1d; margin: 0 0 22px 0; line-height: 1.15;">
-        <span style="color: #3d5afe;">BigCommerce</span> Odoo Connector
-      </h2>
-      <p style="font-size: 16px; color: #4b5563; line-height: 1.7; margin: 0 0 28px 0;">
-        Seamlessly synchronize products, orders, customers, and inventory between your BigCommerce store and Odoo in real-time. Eliminate manual data entry, reduce errors, and run a unified e-commerce operation with bidirectional sync, automated mapping, and granular control over what gets synced and when.
-      </p>
-
-      <div style="margin-bottom: 32px;">
-        <i class="fa fa-book" style="color: #3d5afe; margin-right: 8px; font-size: 16px;"></i>
-        <span style="color: #0c0b1d; font-weight: 600; font-size: 15px;">sdlccorp.com/docs/bigcommerce-odoo-connector</span>
-      </div>
-
-      <a href="https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID" style="display: inline-block; background-color: #3d5afe; color: #ffffff; padding: 14px 34px; border-radius: 30px; font-weight: 700; text-decoration: none; font-size: 16px;">
-        <i class="fa fa-play-circle" style="margin-right: 10px; font-size: 18px;"></i>Watch A Demo
-      </a>
-
-    </div>
-
-  </div>
-
-
-  <!-- ============================================================
-       NEW SECTION: STATS BAR - instant credibility numbers
-       Sits right after the hero, before the overview.
-       PLACEHOLDERS: replace stat values with your real numbers.
-       ============================================================ -->
-
-  <div style="background-color: #3d5afe; padding: 56px 24px;">
-    <div class="row" style="max-width: 1200px; margin: 0 auto;">
-
-      <div class="col-md-3 text-center" style="padding: 16px;">
-        <i class="fa fa-shopping-bag" style="font-size: 38px; color: #e4eaff; margin-bottom: 14px;"></i>
-        <div style="font-size: 42px; font-weight: 800; color: #ffffff; line-height: 1.1;">20+</div>
-        <div style="color: #e4eaff; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin-top: 8px;">STORES SYNCED</div>
-      </div>
-
-      <div class="col-md-3 text-center" style="padding: 16px;">
-        <i class="fa fa-exchange" style="font-size: 38px; color: #e4eaff; margin-bottom: 14px;"></i>
-        <div style="font-size: 42px; font-weight: 800; color: #ffffff; line-height: 1.1;">100+</div>
-        <div style="color: #e4eaff; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin-top: 8px;">ORDERS PROCESSED</div>
-      </div>
-
-      <div class="col-md-3 text-center" style="padding: 16px;">
-        <i class="fa fa-shield" style="font-size: 38px; color: #e4eaff; margin-bottom: 14px;"></i>
-        <div style="font-size: 42px; font-weight: 800; color: #ffffff; line-height: 1.1;">97.99%</div>
-        <div style="color: #e4eaff; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin-top: 8px;">SYNC SUCCESS RATE</div>
-      </div>
-
-      <div class="col-md-3 text-center" style="padding: 16px;">
-        <i class="fa fa-calendar" style="font-size: 38px; color: #e4eaff; margin-bottom: 14px;"></i>
-        <div style="font-size: 42px; font-weight: 800; color: #ffffff; line-height: 1.1;">8+</div>
-        <div style="color: #e4eaff; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin-top: 8px;">YEARS IN PRODUCTION</div>
-      </div>
-
     </div>
   </div>
 
+  <div id="bc-features" style="margin-bottom: 64px;">
+    <p class="text-center" style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3d5afe; margin: 0 0 6px 0;">FEATURES</p>
+    <h2 class="text-center" style="font-size: 32px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">From checkout to warehouse, in one system</h2>
+    <p class="text-center" style="font-size: 16px; color: #6b7280; margin: 0 0 36px 0;">What moves, which way it goes, and what happens when something is off.</p>
 
-  <!-- ============================================================
-       SECTION 2: OVERVIEW / POSITIONING
-       Two-column: value props + implementation CTA  |  capability grid + positioning panel
-       PLACEHOLDERS TO REPLACE:
-         - YYYY                       (year your app was first released)
-         - N+ real-world use cases    (adjust claim or remove the card)
-         - US $500                    (your implementation hours valuation)
-       ============================================================ -->
-
-  <div style="background-color: #ffffff; padding: 64px 24px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div class="row" style="margin: 0;">
-
-      <!-- ===== LEFT COLUMN ===== -->
-      <div class="col-md-6" style="padding: 12px;">
-
-        <!-- Heading -->
-        <h2 style="font-size: 28px; font-weight: 800; color: #0c0b1d; margin: 0 0 16px 0; line-height: 1.3;">
-          Bring BigCommerce operations into Odoo with better control and reliable day-to-day performance
-        </h2>
-
-        <!-- Description -->
-        <p style="font-size: 15px; color: #4b5563; line-height: 1.7; margin: 0 0 24px 0;">
-          Manage products, inventory, orders, fulfilment, returns, refunds, payouts, and customer data between Odoo and BigCommerce through a mature connector built for real business workflows.
-        </p>
-
-        <!-- 4 checkmark cards (2x2 inner grid) -->
-        <div class="row" style="margin: 0 0 24px 0;">
-
-          <div class="col-md-6" style="padding: 6px;">
-            <div style="background-color: #eaefff; border-radius: 10px; padding: 14px 16px; border: 1px solid #e4eaff">
-              <i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 10px; font-size: 18px; vertical-align: top;"></i>
-              <span style="display: inline-block; vertical-align: top; color: #0c0b1d; font-size: 13px; font-weight: 600; line-height: 1.4; width: calc(100% - 32px);">Built and maintained since YYYY (Odoo VX era)</span>
-            </div>
+    <div class="row g-4" style="margin-bottom: 24px;">
+      <div class="col-12 col-lg-7">
+        <div class="h-100" style="background-color: #0f1638; border-radius: 20px; padding: 32px;">
+          <span class="d-inline-block" style="background-color: #243a8f; color: #ffffff; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-bottom: 14px;">BIGCOMMERCE &#8594; ODOO</span>
+          <h3 style="font-size: 26px; font-weight: 800; color: #ffffff; margin: 0 0 12px 0;">Every order, once</h3>
+          <p style="font-size: 15px; line-height: 1.6; color: #c7d2fe; margin: 0 0 18px 0;">Each new or changed order becomes an Odoo sales order. Run the sync again and it updates the same order. You never get a copy.</p>
+          <div class="row g-2">
+            <div class="col-12 col-md-4"><p style="font-size: 14px; color: #e0e7ff; margin: 0;"><i class="fa fa-check" style="color: #86efac; margin-right: 8px;"></i>Every line, shipping and discount</p></div>
+            <div class="col-12 col-md-4"><p style="font-size: 14px; color: #e0e7ff; margin: 0;"><i class="fa fa-check" style="color: #86efac; margin-right: 8px;"></i>The right customer, found by e-mail</p></div>
+            <div class="col-12 col-md-4"><p style="font-size: 14px; color: #e0e7ff; margin: 0;"><i class="fa fa-check" style="color: #86efac; margin-right: 8px;"></i>Paid orders confirmed for you</p></div>
           </div>
-
-          <div class="col-md-6" style="padding: 6px;">
-            <div style="background-color: #eaefff; border-radius: 10px; padding: 14px 16px; border: 1px solid #e4eaff">
-              <i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 10px; font-size: 18px; vertical-align: top;"></i>
-              <span style="display: inline-block; vertical-align: top; color: #0c0b1d; font-size: 13px; font-weight: 600; line-height: 1.4; width: calc(100% - 32px);">Trusted across real-world BigCommerce-Odoo deployments</span>
-            </div>
-          </div>
-
-          <div class="col-md-6" style="padding: 6px;">
-            <div style="background-color: #eaefff; border-radius: 10px; padding: 14px 16px; border: 1px solid #e4eaff">
-              <i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 10px; font-size: 18px; vertical-align: top;"></i>
-              <span style="display: inline-block; vertical-align: top; color: #0c0b1d; font-size: 13px; font-weight: 600; line-height: 1.4; width: calc(100% - 32px);">Designed for standard live operations, not demo-only flows</span>
-            </div>
-          </div>
-
-          <div class="col-md-6" style="padding: 6px;">
-            <div style="background-color: #eaefff; border-radius: 10px; padding: 14px 16px; border: 1px solid #e4eaff">
-              <i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 10px; font-size: 18px; vertical-align: top;"></i>
-              <span style="display: inline-block; vertical-align: top; color: #0c0b1d; font-size: 13px; font-weight: 600; line-height: 1.4; width: calc(100% - 32px);">Upgrade-safe by design - no core changes to Odoo or BigCommerce</span>
-            </div>
-          </div>
-
         </div>
-
-        <!-- Implementation banner -->
-        <div style="background-color: #0c0b1d; border-radius: 12px; padding: 24px">
-          <div style="color: #ffffff; font-size: 17px; font-weight: 700; margin-bottom: 6px; line-height: 1.35;">
-            Implementation Included With Purchase (No Extra Cost)*
-          </div>
-          <div style="color: #d1d5db; font-size: 14px; margin-bottom: 18px;">
-            10 Hours Of Expert-Led Implementation <span style="color: #aab9ff; font-weight: 700;">(Valued At US $500)</span>
-          </div>
-          <a href="#overview" style="display: inline-block; background-color: #3d5afe; color: #ffffff; padding: 10px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 14px; margin-right: 6px; margin-bottom: 6px;">
-            Start Evaluation <i class="fa fa-arrow-right" style="margin-left: 6px;"></i>
-          </a>
-          <a href="#why-us" style="display: inline-block; background-color: #ffffff; color: #0c0b1d; padding: 10px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 14px; margin-bottom: 6px;">
-            View Implementation Detail
-          </a>
-        </div>
-
       </div>
-
-      <!-- ===== RIGHT COLUMN ===== -->
-      <div class="col-md-6" style="padding: 12px;">
-
-        <!-- Bordered container -->
-        <div style="border: 2px solid #0c0b1d; border-radius: 14px; padding: 18px; background-color: #ffffff;">
-
-          <!-- 4 capability cards (2x2) -->
-          <div class="row" style="margin: 0 0 14px 0;">
-
-            <div class="col-md-6" style="padding: 6px;">
-              <div style="background-color: #f9fafb; border-radius: 10px; padding: 16px; border: 1px solid #e5e7eb; min-height: 110px">
-                <i class="fa fa-line-chart" style="color: #0c0b1d; font-size: 22px; display: block; margin-bottom: 10px;"></i>
-                <div style="font-size: 15px; font-weight: 700; color: #0c0b1d; margin-bottom: 4px;">Sales Ops</div>
-                <div style="font-size: 12px; color: #6b7280; line-height: 1.45;">Orders, Fulfillment, Returns, Refunds</div>
-              </div>
-            </div>
-
-            <div class="col-md-6" style="padding: 6px;">
-              <div style="background-color: #f9fafb; border-radius: 10px; padding: 16px; border: 1px solid #e5e7eb; min-height: 110px">
-                <i class="fa fa-archive" style="color: #0c0b1d; font-size: 22px; display: block; margin-bottom: 10px;"></i>
-                <div style="font-size: 15px; font-weight: 700; color: #0c0b1d; margin-bottom: 4px;">Inventory</div>
-                <div style="font-size: 12px; color: #6b7280; line-height: 1.45;">Stock Sync between Odoo &amp; BigCommerce</div>
-              </div>
-            </div>
-
-            <div class="col-md-6" style="padding: 6px;">
-              <div style="background-color: #f9fafb; border-radius: 10px; padding: 16px; border: 1px solid #e5e7eb; min-height: 110px">
-                <i class="fa fa-cubes" style="color: #0c0b1d; font-size: 22px; display: block; margin-bottom: 10px;"></i>
-                <div style="font-size: 15px; font-weight: 700; color: #0c0b1d; margin-bottom: 4px;">Catalog</div>
-                <div style="font-size: 12px; color: #6b7280; line-height: 1.45;">Products, Variants, Pricing, Publishing</div>
-              </div>
-            </div>
-
-            <div class="col-md-6" style="padding: 6px;">
-              <div style="background-color: #f9fafb; border-radius: 10px; padding: 16px; border: 1px solid #e5e7eb; min-height: 110px">
-                <i class="fa fa-money" style="color: #0c0b1d; font-size: 22px; display: block; margin-bottom: 10px;"></i>
-                <div style="font-size: 15px; font-weight: 700; color: #0c0b1d; margin-bottom: 4px;">Finance</div>
-                <div style="font-size: 12px; color: #6b7280; line-height: 1.45;">Get An Insight of Net Profit/Loss*</div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Positioning panel (resilient: stays readable even if bg-color strips) -->
-          <div style="background-color: #f4f7ff; border-left: 4px solid #3d5afe; border-radius: 8px; padding: 18px 20px;">
-            <div style="color: #3d5afe; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px;">POSITIONING</div>
-            <div style="color: #0c0b1d; font-size: 18px; font-weight: 800; margin-bottom: 6px; line-height: 1.3;">
-              Mature BigCommerce Connector. Operationally Safer.
-            </div>
-            <div style="color: #4b5563; font-size: 13px; line-height: 1.55;">
-              Not just sync coverage - better live readiness for BigCommerce businesses running on Odoo.
-            </div>
-          </div>
-
+      <div class="col-12 col-lg-5">
+        <div class="h-100" style="background-color: #fff7ed; border: 1px solid #fed7aa; border-radius: 20px; padding: 28px;">
+          <div style="font-size: 28px; color: #c2410c; margin-bottom: 10px;"><i class="fa fa-life-ring"></i></div>
+          <h3 style="font-size: 21px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Nothing gets lost</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 0 0 12px 0;">If a product is not in Odoo yet, the order still comes in with a placeholder product you can fix. Every failed sync is logged with the reason.</p>
+          <p style="font-size: 14px; font-weight: 700; color: #c2410c; margin: 0;"><i class="fa fa-refresh" style="margin-right: 6px;"></i>Fix it, then run the sync again in one click</p>
         </div>
-
       </div>
-
     </div>
 
+    <div class="row g-4" style="margin-bottom: 24px;">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="h-100" style="background-color: #eef2ff; border: 1px solid #dbe3ff; border-radius: 20px; padding: 28px;">
+          <div style="font-size: 28px; color: #3d5afe; margin-bottom: 10px;"><i class="fa fa-cubes"></i></div>
+          <h3 style="font-size: 21px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Products with images and categories</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 0;">Name, price, SKU, weight, main image and category come into Odoo. BigCommerce variants are matched to your Odoo variants by SKU.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="h-100" style="background-color: #ecfdf5; border: 1px solid #bbf7d0; border-radius: 20px; padding: 28px;">
+          <div style="font-size: 28px; color: #15803d; margin-bottom: 10px;"><i class="fa fa-archive"></i></div>
+          <h3 style="font-size: 21px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">One source of truth for stock</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 0;">Pick which system owns your stock. If it is BigCommerce, Odoo stock is set to match the store. If it is Odoo, your stock levels are sent to the store.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-12 col-lg-4">
+        <div class="h-100" style="background-color: #f5f3ff; border: 1px solid #ddd6fe; border-radius: 20px; padding: 28px;">
+          <div style="font-size: 28px; color: #6d28d9; margin-bottom: 10px;"><i class="fa fa-comments"></i></div>
+          <h3 style="font-size: 21px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Ask your AI assistant</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 0;">Ask about today's orders, low stock, top sellers or sync status, right from the dashboard. It uses your own Google Gemini API key.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="h-100" style="border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <i class="fa fa-bolt" style="font-size: 22px; color: #3d5afe;"></i>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 10px 0 6px 0;">Hears your store</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">Store events are checked with a secret key. Failures are retried.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="h-100" style="border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <i class="fa fa-users" style="font-size: 22px; color: #3d5afe;"></i>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 10px 0 6px 0;">Customers both ways</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">Bring in store customers. Send Odoo contacts that have an e-mail.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="h-100" style="border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <i class="fa fa-sliders" style="font-size: 22px; color: #3d5afe;"></i>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 10px 0 6px 0;">Mapping without code</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">Change which field goes where, and test it first.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="h-100" style="border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <i class="fa fa-lock" style="font-size: 22px; color: #3d5afe;"></i>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 10px 0 6px 0;">Safe by default</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">Two roles: only managers run syncs. API keys are masked. Several stores.</p>
+        </div>
+      </div>
+    </div>
   </div>
 
-
-  <!-- ============================================================
-       SECTION 2B: KEY FEATURES - detailed capability grid (12 cards)
-       Competitor-parity: Webkul / Vraja / Globalteckz all lead with a
-       feature-by-feature breakdown. Cards map to the real module
-       (products, orders, customers, inventory, categories, brands,
-       shipments, webhooks, cron, field mapping, logs, multi-store, AI).
-       ============================================================ -->
-
-  <div id="key-features" style="background-color: #ffffff; padding: 72px 24px; scroll-margin-top: 120px; background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- Header -->
-    <div class="text-center" style="max-width: 820px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">KEY FEATURES</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Everything you need to run <span style="color: #3d5afe;">BigCommerce</span> from Odoo
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; line-height: 1.6; margin: 0;">
-        A complete, two-way integration - products, orders, customers, inventory, shipping and more - kept in sync automatically.
-      </p>
+  <div id="bc-workflow" style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 20px; padding: 40px 28px; margin-bottom: 64px;">
+    <p class="text-center" style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3d5afe; margin: 0 0 6px 0;">HOW IT WORKS</p>
+    <h2 class="text-center" style="font-size: 32px; font-weight: 800; color: #0c0b1d; margin: 0 0 32px 0;">One order, from checkout to confirmed sale</h2>
+    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-3">
+      <div class="col">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <div class="text-center" style="display: inline-block; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; background-color: #3d5afe; color: #ffffff; font-size: 17px; font-weight: 800; margin-bottom: 14px;">1</div>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">A shopper pays</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">BigCommerce tells Odoo right away. Odoo picks it up within 5 minutes.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <div class="text-center" style="display: inline-block; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; background-color: #3d5afe; color: #ffffff; font-size: 17px; font-weight: 800; margin-bottom: 14px;">2</div>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">Odoo creates the order</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">With the customer, every line, shipping and discount.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <div class="text-center" style="display: inline-block; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; background-color: #3d5afe; color: #ffffff; font-size: 17px; font-weight: 800; margin-bottom: 14px;">3</div>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">The order is confirmed</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">A paid order is confirmed. A cancelled one is cancelled.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <div class="text-center" style="display: inline-block; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; background-color: #3d5afe; color: #ffffff; font-size: 17px; font-weight: 800; margin-bottom: 14px;">4</div>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">Stock follows</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">Stock syncs every 20 minutes, in the direction you chose.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="h-100" style="background-color: #ffffff; border: 1px solid #d6dce8; border-radius: 16px; padding: 22px;">
+          <div class="text-center" style="display: inline-block; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; background-color: #16a34a; color: #ffffff; font-size: 17px; font-weight: 800; margin-bottom: 14px;"><i class="fa fa-check"></i></div>
+          <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">You see every run</h3>
+          <p style="font-size: 14px; line-height: 1.55; color: #4b5563; margin: 0;">The dashboard and logs show what ran and what failed.</p>
+        </div>
+      </div>
     </div>
-
-    <div class="row" style="max-width: 1320px; margin: 0 auto;">
-
-      <!-- 1. Product Sync -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-cubes" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Product &amp; Variant Sync</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Import and export products both ways, with variants, options, SKUs, descriptions and images preserved on every sync.</p>
-        </div>
-      </div>
-
-      <!-- 2. Order Import -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-shopping-cart" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Order Import as Sales Orders</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">BigCommerce orders flow into Odoo as native sales orders - line items, taxes, discounts, shipping and the linked customer included.</p>
-        </div>
-      </div>
-
-      <!-- 3. Customer Sync -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-users" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Customer Sync</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Customer records and billing / shipping addresses sync automatically, with duplicate matching so contacts stay clean in Odoo.</p>
-        </div>
-      </div>
-
-      <!-- 4. Inventory Sync -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-archive" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Real-Time Inventory Sync</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Stock levels update between Odoo and BigCommerce as they change, preventing overselling and stock mismatches.</p>
-        </div>
-      </div>
-
-      <!-- 5. Category & Brand -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-sitemap" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Category &amp; Brand Mapping</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">The full BigCommerce category tree and brands map to Odoo product categories, keeping your catalog structure intact.</p>
-        </div>
-      </div>
-
-      <!-- 6. Shipment / Status -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-truck" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Shipment &amp; Status Updates</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Push shipments, tracking numbers and order status (shipped, cancelled, refunded) from Odoo back to BigCommerce automatically.</p>
-        </div>
-      </div>
-
-      <!-- 7. Webhooks -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-bolt" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Real-Time Webhooks</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">BigCommerce webhooks notify Odoo the moment something changes, so new orders and updates appear instantly - no waiting for a cron run.</p>
-        </div>
-      </div>
-
-      <!-- 8. Cron Scheduler -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-clock-o" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Scheduled Auto-Sync</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Configurable cron jobs sync products, orders, customers and inventory on the interval you choose - and reconcile anything a webhook missed.</p>
-        </div>
-      </div>
-
-      <!-- 9. Field Mapping -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-random" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Custom Field Mapping</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Map any BigCommerce field to any Odoo field with a built-in wizard, and test your mapping before you run a single live sync.</p>
-        </div>
-      </div>
-
-      <!-- 10. Operation Logs -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-list-alt" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Full Operation Logs</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Every sync is logged with payloads, responses and error context. See what imported, what failed and why - and re-trigger in one click.</p>
-        </div>
-      </div>
-
-      <!-- 11. Multi-Store -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-globe" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Multi-Store Support</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Connect multiple BigCommerce stores to one Odoo instance. Each store keeps its own configuration, catalog and credentials.</p>
-        </div>
-      </div>
-
-      <!-- 12. AI Assistant -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 26px 24px; min-height: 210px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 16px;">
-            <i class="fa fa-magic" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 8px 0;">Built-In AI Assistant</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">An integrated AI assistant helps with setup questions, product content and sync troubleshooting right inside Odoo.</p>
-        </div>
-      </div>
-
-    </div>
-
   </div>
 
-
-  <!-- ============================================================
-       SECTION 2C: WHAT GETS SYNCED - data coverage matrix
-       Competitor-parity: a sync-coverage table that spells out every
-       record type and the direction it flows. Reuses the Compare-table
-       styling for visual consistency.
-       ============================================================ -->
-
-  <div style="background-color: #f9fafb; padding: 72px 24px; background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div class="text-center" style="max-width: 820px; margin: 0 auto 40px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">WHAT GETS SYNCED</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Complete <span style="color: #3d5afe;">data coverage</span>, both directions
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; line-height: 1.6; margin: 0;">
-        Exactly which records the connector moves between BigCommerce and Odoo - and which way they flow.
-      </p>
+  <div id="bc-screens" style="margin-bottom: 64px;">
+    <p class="text-center" style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3d5afe; margin: 0 0 6px 0;">PRODUCT TOUR</p>
+    <h2 class="text-center" style="font-size: 32px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">See it inside Odoo</h2>
+    <p class="text-center" style="font-size: 16px; color: #6b7280; margin: 0 0 24px 0;">Click a tab to see each screen.</p>
+    <ul class="nav nav-pills justify-content-center" role="tablist" style="margin: 0 0 24px 0; padding: 0;">
+      <li class="nav-item" role="presentation"><a class="nav-link active" id="bc-tl-dash" data-bs-toggle="tab" data-toggle="tab" href="#bc-tp-dash" role="tab" aria-controls="bc-tp-dash" aria-selected="true" style="color: #3d5afe; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 8px 16px; margin: 4px;"><i class="fa fa-tachometer" style="margin-right: 6px;"></i>Dashboard</a></li>
+      <li class="nav-item" role="presentation"><a class="nav-link" id="bc-tl-orders" data-bs-toggle="tab" data-toggle="tab" href="#bc-tp-orders" role="tab" aria-controls="bc-tp-orders" aria-selected="false" style="color: #3d5afe; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 8px 16px; margin: 4px;"><i class="fa fa-shopping-cart" style="margin-right: 6px;"></i>Orders</a></li>
+      <li class="nav-item" role="presentation"><a class="nav-link" id="bc-tl-settings" data-bs-toggle="tab" data-toggle="tab" href="#bc-tp-settings" role="tab" aria-controls="bc-tp-settings" aria-selected="false" style="color: #3d5afe; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 8px 16px; margin: 4px;"><i class="fa fa-cog" style="margin-right: 6px;"></i>Settings</a></li>
+      <li class="nav-item" role="presentation"><a class="nav-link" id="bc-tl-stock" data-bs-toggle="tab" data-toggle="tab" href="#bc-tp-stock" role="tab" aria-controls="bc-tp-stock" aria-selected="false" style="color: #3d5afe; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 8px 16px; margin: 4px;"><i class="fa fa-archive" style="margin-right: 6px;"></i>Stock</a></li>
+    </ul>
+    <div class="tab-content" style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 20px; padding: 24px;">
+      <div class="tab-pane fade show active" id="bc-tp-dash" role="tabpanel" aria-labelledby="bc-tl-dash">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8"><img src="Dashboard.png" alt="BigCommerce dashboard in Odoo" class="img-fluid" style="border: 1px solid #e2e8f0; border-radius: 12px;"/></div>
+          <div class="col-12 col-lg-4">
+            <h3 style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Sync health at a glance</h3>
+            <p style="font-size: 15px; line-height: 1.6; color: #4b5563; margin: 0;">See how many orders, products and categories are synced, and what happened last.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="bc-tp-orders" role="tabpanel" aria-labelledby="bc-tl-orders">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8"><img src="Orders.png" alt="Imported BigCommerce orders in Odoo" class="img-fluid" style="border: 1px solid #e2e8f0; border-radius: 12px;"/></div>
+          <div class="col-12 col-lg-4">
+            <h3 style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Every store order</h3>
+            <p style="font-size: 15px; line-height: 1.6; color: #4b5563; margin: 0;">Each BigCommerce order next to its Odoo sales order, with its status and when it was synced.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="bc-tp-settings" role="tabpanel" aria-labelledby="bc-tl-settings">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8"><img src="Connector.png" alt="Connector settings for one BigCommerce store" class="img-fluid" style="border: 1px solid #e2e8f0; border-radius: 12px;"/></div>
+          <div class="col-12 col-lg-4">
+            <h3 style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">One screen per store</h3>
+            <p style="font-size: 15px; line-height: 1.6; color: #4b5563; margin: 0;">Test the connection and run any sync with one click. API keys are masked.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="bc-tp-stock" role="tabpanel" aria-labelledby="bc-tl-stock">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8"><img src="Inventory.png" alt="Stock sync per product" class="img-fluid" style="border: 1px solid #e2e8f0; border-radius: 12px;"/></div>
+          <div class="col-12 col-lg-4">
+            <h3 style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Stock in step</h3>
+            <p style="font-size: 15px; line-height: 1.6; color: #4b5563; margin: 0;">Stock, price and sync status for every product, with the time of the last sync.</p>
+          </div>
+        </div>
+      </div>
     </div>
-
-    <div style="max-width: 1100px; margin: 0 auto; overflow-x: auto;">
-      <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px;">
-
-        <thead>
-          <tr>
-            <th style="text-align: left; padding: 16px 20px; background-color: #f9fafb; color: #0c0b1d; font-size: 12px; font-weight: 800; letter-spacing: 2px; border-bottom: 2px solid #e5e7eb; width: 26%;">DATA TYPE</th>
-            <th style="text-align: center; padding: 16px 20px; background-color: #e4eaff; color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 1px; border-bottom: 2px solid #9db2ff; width: 22%;">DIRECTION</th>
-            <th style="text-align: left; padding: 16px 20px; background-color: #f9fafb; color: #6b7280; font-size: 12px; font-weight: 800; letter-spacing: 2px; border-bottom: 2px solid #e5e7eb; width: 52%;">WHAT'S INCLUDED</th>
-          </tr>
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-cube" style="color: #3d5afe; margin-right: 8px;"></i>Products</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">BigCommerce &harr; Odoo</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Name, SKU, description, price, weight, images</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-clone" style="color: #3d5afe; margin-right: 8px;"></i>Variants &amp; Options</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">BigCommerce &harr; Odoo</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Option sets, attribute values, per-variant SKU &amp; price</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-sitemap" style="color: #3d5afe; margin-right: 8px;"></i>Categories &amp; Brands</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">BigCommerce &harr; Odoo</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Full category tree hierarchy and brand mapping</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-users" style="color: #3d5afe; margin-right: 8px;"></i>Customers</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">BigCommerce &harr; Odoo</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Contact details, billing &amp; shipping addresses, B2B/B2C</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-shopping-cart" style="color: #3d5afe; margin-right: 8px;"></i>Orders</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">BigCommerce &rarr; Odoo</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Line items, taxes, discounts, shipping, coupons</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-archive" style="color: #3d5afe; margin-right: 8px;"></i>Inventory / Stock</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">BigCommerce &harr; Odoo</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Real-time quantity updates to prevent overselling</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;"><i class="fa fa-truck" style="color: #3d5afe; margin-right: 8px;"></i>Shipments &amp; Tracking</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Odoo &rarr; BigCommerce</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Shipment creation with carrier &amp; tracking numbers</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; vertical-align: top;"><i class="fa fa-refresh" style="color: #3d5afe; margin-right: 8px;"></i>Order Status</td>
-            <td style="padding: 14px 20px; text-align: center; color: #3d5afe; font-size: 13px; font-weight: 800; vertical-align: top;">Odoo &rarr; BigCommerce</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; vertical-align: top;">Shipped, cancelled and refunded status write-back</td>
-          </tr>
-
-        </tbody>
-      </table>
-    </div>
-
-    <div class="text-center" style="margin-top: 18px;">
-      <p style="font-size: 12px; color: #9ca3af; margin: 0;">
-        <i class="fa fa-info-circle" style="margin-right: 6px;"></i>&harr; two-way sync &nbsp;&middot;&nbsp; &rarr; one-way sync
-      </p>
-    </div>
-
   </div>
 
-
-  <!-- ============================================================
-       SECTION 2D: BIGCOMMERCE API SETUP - connect in 3 steps
-       Competitor-parity: Vraja / Webkul dedicate a full walkthrough to
-       BigCommerce credential + webhook setup. Real BigCommerce specifics:
-       Store-Level API Account -> Client ID, Store Hash, Access Token;
-       webhook scopes for orders & products.
-       ============================================================ -->
-
-  <div style="background-color: #ffffff; padding: 72px 24px; background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- Header -->
-    <div class="text-center" style="max-width: 820px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">SETUP IN MINUTES</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Connect BigCommerce to Odoo in <span style="color: #3d5afe;">3 steps</span>
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; line-height: 1.6; margin: 0;">
-        No middleware, no third-party storefront apps - just your BigCommerce API credentials and you're live.
-      </p>
+  <div id="bc-specs" style="margin-bottom: 64px;">
+    <p class="text-center" style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3d5afe; margin: 0 0 6px 0;">TECHNICAL SPECS</p>
+    <h2 class="text-center" style="font-size: 32px; font-weight: 800; color: #0c0b1d; margin: 0 0 32px 0;">What syncs, and which way</h2>
+    <div style="border: 1px solid #d6dce8; border-radius: 16px; padding: 4px 20px; margin-bottom: 24px;">
+      <div class="row g-2 d-none d-md-flex" style="padding: 12px 0; border-bottom: 1px solid #e2e8f0;">
+        <div class="col-md-2" style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #64748b;">DATA</div>
+        <div class="col-md-3" style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #64748b;">DIRECTION</div>
+        <div class="col-md-4" style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #64748b;">WHAT HAPPENS</div>
+        <div class="col-md-3" style="font-size: 12px; font-weight: 700; letter-spacing: 1px; color: #64748b;">HOW OFTEN</div>
+      </div>
+      <div class="row g-2" style="padding: 14px 0; border-bottom: 1px solid #e2e8f0;">
+        <div class="col-6 col-md-2" style="font-size: 15px; font-weight: 700; color: #0c0b1d;">Orders</div>
+        <div class="col-6 col-md-3" style="font-size: 14px; font-weight: 700; color: #3d5afe;">BigCommerce &#8594; Odoo</div>
+        <div class="col-12 col-md-4" style="font-size: 14px; line-height: 1.5; color: #374151;">New and changed orders become sales orders</div>
+        <div class="col-12 col-md-3" style="font-size: 13px; line-height: 1.5; color: #64748b;"><i class="fa fa-clock-o" style="margin-right: 6px;"></i>Within 5 min of a store event; scheduled sync every 15 min</div>
+      </div>
+      <div class="row g-2" style="padding: 14px 0; border-bottom: 1px solid #e2e8f0;">
+        <div class="col-6 col-md-2" style="font-size: 15px; font-weight: 700; color: #0c0b1d;">Products</div>
+        <div class="col-6 col-md-3" style="font-size: 14px; font-weight: 700; color: #3d5afe;">Both ways</div>
+        <div class="col-12 col-md-4" style="font-size: 14px; line-height: 1.5; color: #374151;">Import with image and category; export of your sellable products</div>
+        <div class="col-12 col-md-3" style="font-size: 13px; line-height: 1.5; color: #64748b;"><i class="fa fa-clock-o" style="margin-right: 6px;"></i>Import every 30 min; export when you click</div>
+      </div>
+      <div class="row g-2" style="padding: 14px 0; border-bottom: 1px solid #e2e8f0;">
+        <div class="col-6 col-md-2" style="font-size: 15px; font-weight: 700; color: #0c0b1d;">Categories</div>
+        <div class="col-6 col-md-3" style="font-size: 14px; font-weight: 700; color: #3d5afe;">BigCommerce &#8594; Odoo</div>
+        <div class="col-12 col-md-4" style="font-size: 14px; line-height: 1.5; color: #374151;">The full category tree</div>
+        <div class="col-12 col-md-3" style="font-size: 13px; line-height: 1.5; color: #64748b;"><i class="fa fa-clock-o" style="margin-right: 6px;"></i>When you click</div>
+      </div>
+      <div class="row g-2" style="padding: 14px 0; border-bottom: 1px solid #e2e8f0;">
+        <div class="col-6 col-md-2" style="font-size: 15px; font-weight: 700; color: #0c0b1d;">Customers</div>
+        <div class="col-6 col-md-3" style="font-size: 14px; font-weight: 700; color: #3d5afe;">Both ways</div>
+        <div class="col-12 col-md-4" style="font-size: 14px; line-height: 1.5; color: #374151;">Import of store customers; export of Odoo contacts with an e-mail</div>
+        <div class="col-12 col-md-3" style="font-size: 13px; line-height: 1.5; color: #64748b;"><i class="fa fa-clock-o" style="margin-right: 6px;"></i>Import every 30 min; export when you click</div>
+      </div>
+      <div class="row g-2" style="padding: 14px 0; border-bottom: 1px solid #e2e8f0;">
+        <div class="col-6 col-md-2" style="font-size: 15px; font-weight: 700; color: #0c0b1d;">Stock</div>
+        <div class="col-6 col-md-3" style="font-size: 14px; font-weight: 700; color: #3d5afe;">One way, you choose</div>
+        <div class="col-12 col-md-4" style="font-size: 14px; line-height: 1.5; color: #374151;">Follows whichever system you make the stock master</div>
+        <div class="col-12 col-md-3" style="font-size: 13px; line-height: 1.5; color: #64748b;"><i class="fa fa-clock-o" style="margin-right: 6px;"></i>Every 20 min</div>
+      </div>
+      <div class="row g-2" style="padding: 14px 0;">
+        <div class="col-6 col-md-2" style="font-size: 15px; font-weight: 700; color: #0c0b1d;">Store events</div>
+        <div class="col-6 col-md-3" style="font-size: 14px; font-weight: 700; color: #3d5afe;">BigCommerce &#8594; Odoo</div>
+        <div class="col-12 col-md-4" style="font-size: 14px; line-height: 1.5; color: #374151;">Order, product and customer changes picked up</div>
+        <div class="col-12 col-md-3" style="font-size: 13px; line-height: 1.5; color: #64748b;"><i class="fa fa-clock-o" style="margin-right: 6px;"></i>Every 5 min</div>
+      </div>
     </div>
-
-    <div class="row" style="max-width: 1320px; margin: 0 auto 36px auto;">
-
-      <!-- Step 1: API account -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 280px;">
-          <div style="margin-bottom: 16px;">
-            <span style="display: inline-block; width: 40px; height: 40px; background-color: #3d5afe; color: #ffffff; border-radius: 10px; text-align: center; line-height: 40px; font-weight: 800; font-size: 18px; vertical-align: middle;">1</span>
-            <span style="display: inline-block; vertical-align: middle; margin-left: 12px; font-size: 17px; font-weight: 800; color: #0c0b1d;">Create a Store API Account</span>
-          </div>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.65; margin: 0 0 14px 0;">
-            In BigCommerce, go to <strong>Settings &rarr; API &rarr; Store-level API accounts</strong> and create an account with read/write scopes. Copy the three credentials:
-          </p>
-          <div style="background-color: #0c0b1d; border-radius: 10px; padding: 14px 16px;">
-            <div style="color: #9db2ff; font-size: 12px; font-weight: 700; line-height: 2; font-family: monospace;">
-              <div><i class="fa fa-key" style="margin-right: 8px;"></i>Client ID</div>
-              <div><i class="fa fa-database" style="margin-right: 8px;"></i>Store Hash</div>
-              <div><i class="fa fa-lock" style="margin-right: 8px;"></i>Access Token</div>
-            </div>
-          </div>
+    <div class="row g-4">
+      <div class="col-12 col-lg-4">
+        <div class="h-100" style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0;"><i class="fa fa-cogs" style="color: #3d5afe; margin-right: 8px;"></i>Requirements</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong>Odoo:</strong> 17.0, Community tested</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong>Odoo apps:</strong> Sales, Inventory, Invoicing, Contacts, Delivery, Discuss</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong>Python:</strong> requests</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong>BigCommerce:</strong> REST API v2 and v3, rate limits respected</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0;"><strong>License:</strong> OPL-1</p>
         </div>
       </div>
-
-      <!-- Step 2: Configure store in Odoo -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 280px;">
-          <div style="margin-bottom: 16px;">
-            <span style="display: inline-block; width: 40px; height: 40px; background-color: #3d5afe; color: #ffffff; border-radius: 10px; text-align: center; line-height: 40px; font-weight: 800; font-size: 18px; vertical-align: middle;">2</span>
-            <span style="display: inline-block; vertical-align: middle; margin-left: 12px; font-size: 17px; font-weight: 800; color: #0c0b1d;">Add the Store in Odoo</span>
-          </div>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.65; margin: 0 0 14px 0;">
-            Open the connector, create a new BigCommerce store and paste your credentials. Then set your sync preferences:
-          </p>
-          <div style="font-size: 13px; color: #374151; line-height: 1.9;">
-            <div><i class="fa fa-check" style="color: #3d5afe; margin-right: 8px;"></i>Price list &amp; default order status</div>
-            <div><i class="fa fa-check" style="color: #3d5afe; margin-right: 8px;"></i>Tax handling (separate line / Odoo default)</div>
-            <div><i class="fa fa-check" style="color: #3d5afe; margin-right: 8px;"></i>Match products by SKU (avoid duplicates)</div>
-            <div><i class="fa fa-check" style="color: #3d5afe; margin-right: 8px;"></i>Auto-import orders &amp; auto-create invoices</div>
-          </div>
+      <div class="col-12 col-lg-4">
+        <div class="h-100" style="background-color: #eef2ff; border: 1px solid #dbe3ff; border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0;"><i class="fa fa-rocket" style="color: #3d5afe; margin-right: 8px;"></i>Set up in four steps</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong style="color: #3d5afe;">1</strong>&nbsp; Create an API account in BigCommerce.</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong style="color: #3d5afe;">2</strong>&nbsp; Add a connector in Odoo and test it.</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0 0 8px 0;"><strong style="color: #3d5afe;">3</strong>&nbsp; Turn on store events (your Odoo needs HTTPS).</p>
+          <p style="font-size: 14px; line-height: 1.6; color: #374151; margin: 0;"><strong style="color: #3d5afe;">4</strong>&nbsp; Switch on the automatic jobs.</p>
         </div>
       </div>
-
-      <!-- Step 3: Webhooks & go live -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 280px;">
-          <div style="margin-bottom: 16px;">
-            <span style="display: inline-block; width: 40px; height: 40px; background-color: #3d5afe; color: #ffffff; border-radius: 10px; text-align: center; line-height: 40px; font-weight: 800; font-size: 18px; vertical-align: middle;">3</span>
-            <span style="display: inline-block; vertical-align: middle; margin-left: 12px; font-size: 17px; font-weight: 800; color: #0c0b1d;">Enable Webhooks &amp; Sync</span>
-          </div>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.65; margin: 0 0 14px 0;">
-            Register real-time webhooks in one click and run your first import. Supported webhook scopes:
-          </p>
-          <div>
-            <span style="display: inline-block; background-color: #eef3ff; color: #3d5afe; border: 1px solid #c9d4ff; padding: 5px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; margin: 0 4px 6px 0;">Order Created</span>
-            <span style="display: inline-block; background-color: #eef3ff; color: #3d5afe; border: 1px solid #c9d4ff; padding: 5px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; margin: 0 4px 6px 0;">Order Updated</span>
-            <span style="display: inline-block; background-color: #eef3ff; color: #3d5afe; border: 1px solid #c9d4ff; padding: 5px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; margin: 0 4px 6px 0;">Order Status</span>
-            <span style="display: inline-block; background-color: #eef3ff; color: #3d5afe; border: 1px solid #c9d4ff; padding: 5px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; margin: 0 4px 6px 0;">Product Created</span>
-            <span style="display: inline-block; background-color: #eef3ff; color: #3d5afe; border: 1px solid #c9d4ff; padding: 5px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; margin: 0 4px 6px 0;">Product Updated</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Reassurance strip -->
-    <div class="text-center">
-      <span style="display: inline-block; background-color: #eef3ff; border: 1px solid #c9d4ff; border-radius: 30px; padding: 12px 24px; font-size: 14px; color: #0c0b1d; font-weight: 600;">
-        <i class="fa fa-magic" style="color: #3d5afe; margin-right: 8px;"></i>Not sure where to start? Our 10-hour implementation covers the full setup for you.
-      </span>
-    </div>
-
-  </div>
-
-
-  <!-- ============================================================
-       SECTION 3: WHY SDLC CORP (merged - value props + credentials)
-       Two grids under one header:
-         Grid 1: 6 FA-icon value-prop cards (3x2)
-         Grid 2: 8 PNG-icon credential cards (4x2)
-       Uses these PNG files (drop in description folder):
-         odoo_partner.png, Professionals_100.png, Trust.png,
-         Customer-Retention.png, Ecommerce.png, OdooCustomization.png,
-         odoo-mobile-app.png, "24 support.png" (referenced as 24%20support.png)
-       ============================================================ -->
-
-  <div id="why-us" style="background-color: #f8fafc; padding: 72px 24px; scroll-margin-top: 120px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- Header (standardized: eyebrow + h2 + subtitle, centered) -->
-    <div class="text-center" style="max-width: 820px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">WHY SDLC CORP</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Why businesses choose <span style="color: #3d5afe;">SDLC Corp</span> for Odoo connectors.
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; line-height: 1.6; margin: 0;">
-        Beyond the connector itself - what you get from choosing SDLC Corp as your long-term Odoo development partner.
-      </p>
-    </div>
-
-    <!-- 6 cards in 3x2 grid -->
-    <div class="row" style="margin: 0; max-width: 1600px; margin-left: auto; margin-right: auto;">
-
-      <!-- Card 1: Trusted Partner -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 240px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 18px;">
-            <i class="fa fa-certificate" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 10px 0;">Odoo Trusted Partner since 2015</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Recognized by Odoo S.A. as a verified development partner. 7 years of certified expertise across CE and EE deployments.</p>
-        </div>
-      </div>
-
-      <!-- Card 2: Engineering team -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 240px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 18px;">
-            <i class="fa fa-users" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 10px 0;">Full engineering team</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Not a solo developer. 25+ Odoo specialists across backend, frontend, QA, DevOps, and customer success.</p>
-        </div>
-      </div>
-
-      <!-- Card 3: Global deployment -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 240px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 18px;">
-            <i class="fa fa-globe" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 10px 0;">Global deployment experience</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">200+ live deployments across 30+ countries. EU, US, Asia, Middle East - varied tax regimes, currencies, languages.</p>
-        </div>
-      </div>
-
-      <!-- Card 4: Comprehensive services -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 240px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 18px;">
-            <i class="fa fa-cogs" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 10px 0;">Comprehensive Odoo services</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Beyond connectors: custom Odoo development, ERP implementation, theme design, performance tuning, training.</p>
-        </div>
-      </div>
-
-      <!-- Card 5: Time zone coverage -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 240px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 18px;">
-            <i class="fa fa-clock-o" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 10px 0;">Coverage across time zones</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Indian engineering team aligned with EU &amp; US business hours. &lt;1 hour first-response time during Mon-Fri 09:30-18:30 IST.</p>
-        </div>
-      </div>
-
-      <!-- Card 6: Long-term partnership -->
-      <div class="col-md-4" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 24px; min-height: 240px">
-          <div style="width: 48px; height: 48px; background-color: #eaefff; border-radius: 12px; text-align: center; line-height: 48px; margin-bottom: 18px;">
-            <i class="fa fa-handshake-o" style="color: #3d5afe; font-size: 22px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 17px; font-weight: 700; color: #0c0b1d; margin: 0 0 10px 0;">Long-term partnership</h3>
-          <p style="font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0;">Many customers since 2018-2020 still use the same connector with regular feature updates. We ship for the long haul.</p>
-        </div>
-      </div>
-
-    </div>
-    <!-- End Grid 1: Value props -->
-
-
-    <!-- ===== Grid 2: Credentials & services (8 PNG-icon cards, 4x2) ===== -->
-    <div class="row" style="margin: 0 auto; max-width: 1600px;">
-
-      <!-- Odoo Partner -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-certificate" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">Odoo Ready Partner</div>
-        </div>
-      </div>
-
-      <!-- 100+ Experts -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-users" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">100+ Experts</div>
-        </div>
-      </div>
-
-      <!-- 10+ Years -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-shield" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">10+ Years of Trustworthy Experience</div>
-        </div>
-      </div>
-
-      <!-- Retention -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-heart" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">95%+ Client Retention Rate</div>
-        </div>
-      </div>
-
-      <!-- Ecommerce -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-shopping-cart" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">Ecommerce Development</div>
-        </div>
-      </div>
-
-      <!-- Odoo Customization -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-cogs" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">Odoo Customization</div>
-        </div>
-      </div>
-
-      <!-- Mobile App Dev -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-mobile" style="color: #3d5afe; font-size: 40px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">Odoo Mobile App Development</div>
-        </div>
-      </div>
-
-      <!-- 24/7 Support -->
-      <div class="col-md-3" style="padding: 12px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 16px; text-align: center; min-height: 200px">
-          <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-            <i class="fa fa-headphones" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <div style="font-size: 14px; font-weight: 700; color: #0c0b1d; line-height: 1.4;">24/7 Support</div>
-        </div>
-      </div>
-
-    </div>
-    <!-- End Grid 2 -->
-
-  </div>
-  <!-- End #why-us merged section -->
-
-
-  <!-- ============================================================
-       NEW SECTION: HOW IT WORKS - 4-step process visual
-       Sits between Why-Us (credibility) and Final CTA (action).
-       FILES NEEDED: step_01.png, step_02.png, step_03.png, step_04.png
-       ============================================================ -->
-
-  <div style="background-color: #ffffff; padding: 72px 24px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div class="text-center" style="max-width: 760px; margin: 0 auto 56px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">HOW IT WORKS</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        From <span style="color: #3d5afe;">install</span> to <span style="color: #3d5afe;">live sync</span> in 4 steps
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; margin: 0; line-height: 1.65;">
-        Our team walks you through the entire setup. Most stores go live within a week.
-      </p>
-    </div>
-
-    <div class="row" style="max-width: 1200px; margin: 0 auto;">
-
-      <div class="col-md-3 text-center" style="padding: 18px;">
-        <div style="width: 96px; height: 96px; margin: 0 auto 18px auto; background-color: #eef3ff; border: 2px solid #c9d4ff; border-radius: 50%; line-height: 92px;">
-          <span style="color: #3d5afe; font-size: 34px; font-weight: 800; vertical-align: middle;">1</span>
-        </div>
-        <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.3;">
-          Install &amp; License
-        </h3>
-        <p style="font-size: 14px; color: #6b7280; margin: 0; line-height: 1.65;">
-          Buy from the Odoo Apps Store and install in your database - under 5 minutes.
-        </p>
-      </div>
-
-      <div class="col-md-3 text-center" style="padding: 18px;">
-        <div style="width: 96px; height: 96px; margin: 0 auto 18px auto; background-color: #eef3ff; border: 2px solid #c9d4ff; border-radius: 50%; line-height: 92px;">
-          <span style="color: #3d5afe; font-size: 34px; font-weight: 800; vertical-align: middle;">2</span>
-        </div>
-        <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.3;">
-          Configure with Us
-        </h3>
-        <p style="font-size: 14px; color: #6b7280; margin: 0; line-height: 1.65;">
-          Our team works with you for 10 hours - field mapping, sync rules, webhook setup.
-        </p>
-      </div>
-
-      <div class="col-md-3 text-center" style="padding: 18px;">
-        <div style="width: 96px; height: 96px; margin: 0 auto 18px auto; background-color: #eef3ff; border: 2px solid #c9d4ff; border-radius: 50%; line-height: 92px;">
-          <span style="color: #3d5afe; font-size: 34px; font-weight: 800; vertical-align: middle;">3</span>
-        </div>
-        <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.3;">
-          Test Against Your Data
-        </h3>
-        <p style="font-size: 14px; color: #6b7280; margin: 0; line-height: 1.65;">
-          Run real-store data through a sandbox sync. Diagnose, adjust, validate end-to-end.
-        </p>
-      </div>
-
-      <div class="col-md-3 text-center" style="padding: 18px;">
-        <div style="width: 96px; height: 96px; margin: 0 auto 18px auto; background-color: #3d5afe; border: 2px solid #3d5afe; border-radius: 50%; line-height: 92px;">
-          <span style="color: #ffffff; font-size: 34px; font-weight: 800; vertical-align: middle;">4</span>
-        </div>
-        <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.3;">
-          Go Live
-        </h3>
-        <p style="font-size: 14px; color: #6b7280; margin: 0; line-height: 1.65;">
-          Switch on production sync. Monitor through the dashboard. Support continues for 90 days.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-
-
-  <!-- ============================================================
-       SECTION 4: FINAL CTA (light, brand-warm style)
-       Two-column: headline+CTAs left, illustration right.
-       PLACEHOLDERS:
-         - cta_illustration.png       (right-side illustration, ~480x340 PNG
-                                       with transparent bg, robot/mascot/3D
-                                       render, etc.)
-         - "1800-XXX-XXXX / +1..."    (your support phone numbers)
-         - "sales@sdlccorp.com"     (your contact email in the mailto:)
-         - "SDLC Corp Odoo Solutions" (adjust if you want to focus on the
-                                       product instead of the company brand)
-       ============================================================ -->
-
-  <div style="background-color: #eef3ff; padding: 64px 24px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div style="max-width: 1600px; margin: 0 auto;">
-
-      <div class="row" style="margin: 0;">
-
-        <!-- ===== Left: Headline + CTAs ===== -->
-        <div class="col-md-7" style="padding: 24px 12px;">
-
-          <h2 style="font-size: 42px; font-weight: 800; line-height: 1.2; margin: 0 0 18px 0;">
-            <span style="color: #0c0b1d;">Go Beyond Ordinary with</span><br/>
-            <span style="color: #3d5afe;">SDLC Corp Odoo Solutions</span>
-          </h2>
-
-          <p style="font-size: 17px; color: #6b7280; line-height: 1.6; margin: 0 0 28px 0; max-width: 560px;">
-            Peerless, powerful, and personalized apps to streamline every workflow.
-          </p>
-
-          <!-- CTAs -->
-          <div>
-            <a href="tel:+14155940097" style="display: inline-block; background-color: #3d5afe; color: #ffffff; padding: 14px 28px; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 15px; margin-right: 8px; margin-bottom: 8px;">
-              <i class="fa fa-phone" style="margin-right: 8px;"></i>+1 (415) 594-0097
-            </a>
-            <a href="mailto:sales@sdlccorp.com" style="display: inline-block; background-color: #ffffff; color: #3d5afe; padding: 12px 28px; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 15px; border: 2px solid #3d5afe; margin-bottom: 8px;">
-              <i class="fa fa-envelope" style="margin-right: 8px;"></i>Mail Us
-            </a>
-          </div>
-
-        </div>
-
-        <!-- ===== Right: on-brand sync graphic (CSS, no image) ===== -->
-        <div class="col-md-5 text-center" style="padding: 24px 12px;">
-          <div style="display: inline-block; background-color: #ffffff; border: 1px solid #c9d4ff; border-radius: 16px; padding: 32px 28px; box-shadow: 0 12px 36px rgba(61,90,254,0.18);">
-            <span style="display: inline-block; width: 76px; height: 76px; background-color: #0c0b1d; border-radius: 16px; line-height: 76px; vertical-align: middle;">
-              <i class="fa fa-shopping-cart" style="color: #ffffff; font-size: 32px; vertical-align: middle;"></i>
-            </span>
-            <i class="fa fa-exchange" style="color: #3d5afe; font-size: 28px; margin: 0 18px; vertical-align: middle;"></i>
-            <span style="display: inline-block; width: 76px; height: 76px; background-color: #3d5afe; border-radius: 16px; line-height: 76px; vertical-align: middle;">
-              <i class="fa fa-cubes" style="color: #ffffff; font-size: 32px; vertical-align: middle;"></i>
-            </span>
-            <div style="margin-top: 20px; font-size: 16px; font-weight: 800; color: #0c0b1d;">BigCommerce <span style="color: #3d5afe;">&harr;</span> Odoo</div>
-            <div style="margin-top: 4px; font-size: 13px; color: #6b7280;">Real-time, two-way sync</div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-
-  <!-- ============================================================
-       SECTION 5: HOW WE COMPARE
-       Comparison table - SDLC Connector vs typical alternatives.
-       Brand purple highlights the "winning" column.
-       PLACEHOLDERS / VERIFY:
-         - "$19.99 one-time"       (your actual price - keep in sync with __manifest__.py)
-         - "10 hours / $500"       (implementation offer)
-         - "v16, v17, v18 - CE & EE"  (supported Odoo versions)
-         - "Since 2018 - 200+ live stores"  (track record)
-         - All claims should match your real product positioning.
-       ============================================================ -->
-
-  <div style="padding: 72px 24px; background-color: #ffffff;">
-
-    <!-- Header (standardized: eyebrow + h2 + subtitle, centered) -->
-    <div class="text-center" style="max-width: 820px; margin: 0 auto 40px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">HOW WE COMPARE</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        SDLC Corp <span style="color: #3d5afe;">vs typical alternatives</span>.
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; line-height: 1.6; margin: 0;">
-        Honest comparison against the patterns we see most often in competing BigCommerce-Odoo connectors.
-      </p>
-    </div>
-
-    <!-- Comparison table -->
-    <div style="max-width: 1600px; margin: 0 auto; overflow-x: auto;">
-      <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px;">
-
-        <!-- Header row -->
-        <thead>
-          <tr>
-            <th style="text-align: left; padding: 18px 20px; background-color: #f9fafb; color: #0c0b1d; font-size: 12px; font-weight: 800; letter-spacing: 2px; border-bottom: 2px solid #e5e7eb; width: 22%;">FEATURE</th>
-            <th style="text-align: left; padding: 18px 20px; background-color: #e4eaff; color: #3d5afe; font-size: 14px; font-weight: 800; border-bottom: 2px solid #9db2ff; width: 39%;"><i class="fa fa-star" style="margin-right: 6px;"></i>SDLC Connector</th>
-            <th style="text-align: left; padding: 18px 20px; background-color: #f9fafb; color: #6b7280; font-size: 14px; font-weight: 700; border-bottom: 2px solid #e5e7eb; width: 39%;">Typical Alternatives</th>
-          </tr>
-        </thead>
-
-        <!-- Body rows -->
-        <tbody>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Sync direction</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>Two-way - full bidirectional</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Often one-way (BigCommerce &rarr; Odoo only)</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Pricing model</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>$19.99 one-time - lifetime updates</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">$30-100/month subscription</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Implementation help</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>10 hours included - valued at $500</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Charged separately at $80-150/hr</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Odoo versions covered</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>v16, v17, v18 - CE &amp; EE</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Often single version, EE-only</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Multi-store support</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>Unlimited stores - included</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Per-store fees ($10-30/store/mo)</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Sync mechanism</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>Webhook + cron + retry queue</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Polling-only or no retry handler</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Built-in AI assistance</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>AI insights, content assistant &amp; chatbot - included</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Not available</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Production track record</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; border-bottom: 1px solid #9db2ff; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>Since 2018 - 200+ live stores</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top;">Newer, smaller deployment base</td>
-          </tr>
-
-          <tr>
-            <td style="padding: 14px 20px; color: #0c0b1d; font-size: 14px; font-weight: 700; vertical-align: top;">Support team</td>
-            <td style="padding: 14px 20px; background-color: #e4eaff; color: #0c0b1d; font-size: 14px; vertical-align: top;"><i class="fa fa-check-circle" style="color: #3d5afe; margin-right: 8px;"></i>The engineers who built it</td>
-            <td style="padding: 14px 20px; color: #6b7280; font-size: 14px; vertical-align: top;">Tier-1 outsourced helpdesk</td>
-          </tr>
-
-        </tbody>
-      </table>
-    </div>
-
-  </div>
-
-
-  <!-- ============================================================
-       NEW SECTION: INDUSTRIES SERVED - fit qualification
-       Sits between Compare and Support.
-       FILES NEEDED: industry_fashion.png, industry_electronics.png,
-                     industry_food.png, industry_health.png,
-                     industry_home.png, industry_b2b.png
-       ============================================================ -->
-
-  <div style="background-color: #f9fafb; padding: 72px 24px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div class="text-center" style="max-width: 760px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">INDUSTRIES SERVED</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Built for any <span style="color: #3d5afe;">BigCommerce</span> category
-      </h2>
-      <p style="font-size: 15px; color: #6b7280; margin: 0; line-height: 1.65;">
-        Some of the categories where our connector is already running production stores.
-      </p>
-    </div>
-
-    <div class="row" style="max-width: 1200px; margin: 0 auto;">
-
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 22px; text-align: center">
-          <div style="width: 84px; height: 84px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 84px;">
-            <i class="fa fa-shopping-bag" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 18px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Fashion &amp; Apparel</h3>
-          <p style="font-size: 13px; color: #6b7280; margin: 0; line-height: 1.6;">
-            Variant-heavy catalogs, seasonal SKUs, size and color matrix sync.
+      <div class="col-12 col-lg-4">
+        <div class="h-100" style="background-color: #ffffff; border: 1px dashed #cbd5e1; border-radius: 16px; padding: 24px;">
+          <h3 style="font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0;"><i class="fa fa-info-circle" style="color: #64748b; margin-right: 8px;"></i>Good to know before you buy</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 0 0 8px 0;">This version does not yet:</p>
+          <p style="font-size: 14px; line-height: 1.8; color: #4b5563; margin: 0;">
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>send shipments or tracking numbers to BigCommerce<br/>
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>create Odoo variants from BigCommerce options<br/>
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>send variants or images to BigCommerce<br/>
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>handle refunds or credit notes<br/>
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>create invoices or payments<br/>
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>update order status in BigCommerce<br/>
+            <i class="fa fa-minus" style="color: #94a3b8; margin-right: 8px;"></i>sync stock of lot or serial products
           </p>
         </div>
       </div>
-
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 22px; text-align: center">
-          <div style="width: 84px; height: 84px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 84px;">
-            <i class="fa fa-laptop" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 18px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Electronics</h3>
-          <p style="font-size: 13px; color: #6b7280; margin: 0; line-height: 1.6;">
-            Serial number tracking, bundle products, warranty registration data.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 22px; text-align: center">
-          <div style="width: 84px; height: 84px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 84px;">
-            <i class="fa fa-cutlery" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 18px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Food &amp; Beverage</h3>
-          <p style="font-size: 13px; color: #6b7280; margin: 0; line-height: 1.6;">
-            Subscription orders, expiry-aware inventory, regional pricing rules.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 22px; text-align: center">
-          <div style="width: 84px; height: 84px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 84px;">
-            <i class="fa fa-heartbeat" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 18px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Health &amp; Beauty</h3>
-          <p style="font-size: 13px; color: #6b7280; margin: 0; line-height: 1.6;">
-            Lot/batch tracking, regulatory compliance fields, repeat-buyer analytics.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 22px; text-align: center">
-          <div style="width: 84px; height: 84px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 84px;">
-            <i class="fa fa-home" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 18px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">Home &amp; Lifestyle</h3>
-          <p style="font-size: 13px; color: #6b7280; margin: 0; line-height: 1.6;">
-            Heavy and oversized items, custom shipping rates, multi-warehouse routing.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 28px 22px; text-align: center">
-          <div style="width: 84px; height: 84px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 84px;">
-            <i class="fa fa-handshake-o" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-          </div>
-          <h3 style="font-size: 18px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0;">B2B &amp; Wholesale</h3>
-          <p style="font-size: 13px; color: #6b7280; margin: 0; line-height: 1.6;">
-            Tier pricing, customer-specific catalogs, NET payment terms, bulk orders.
-          </p>
-        </div>
-      </div>
-
     </div>
-
   </div>
 
-
-  <!-- ============================================================
-       SECTION 6: SUPPORT - "Connect with us"
-       Map with 5 location markers + global offices address grid +
-       3-column contact strip. Reached via the "Support" nav anchor.
-
-       FILES NEEDED in description folder:
-         - world_map.png        (dotted world map, ~1000x500 PNG)
-         - flag_us.png, flag_uk.png, flag_qa.png, flag_ae.png, flag_in.png
-                                (round flag icons, ~32x32 PNG)
-
-       PLACEHOLDERS / VERIFY:
-         - top/left % on each marker - fine-tune to match your map image
-         - "Transform Digital LLC" appears in the US card (legal entity?
-           remove if you'd rather just show "SDLC Corp" everywhere)
-         - sales@sdlccorp.com / sales@sdlccorp.com  (replace with real)
-         - "Mon-Fri 9am to 6:30pm"  (replace with your support hours)
-       ============================================================ -->
-
-  <div id="support" style="background-color: #f9fafb; padding: 72px 24px; scroll-margin-top: 120px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- Header (standardized: eyebrow + h2 + subtitle, centered) -->
-    <div class="text-center" style="max-width: 760px; margin: 0 auto 40px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">GLOBAL SUPPORT</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Five offices, one <span style="color: #3d5afe;">dedicated team</span>
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; margin: 0; line-height: 1.65;">
-        Connect with us for a free demo or implementation consultation. SDLC Corp is available 24/7 to discuss your thoughts and queries.
+  <div id="bc-news" style="margin-bottom: 64px;">
+    <p class="text-center" style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3d5afe; margin: 0 0 6px 0;">WHAT'S NEW</p>
+    <h2 class="text-center" style="font-size: 32px; font-weight: 800; color: #0c0b1d; margin: 0 0 28px 0;">Actively maintained</h2>
+    <details open="open" style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px;">
+      <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;"><span class="d-inline-block" style="background-color: #3d5afe; color: #ffffff; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; margin-right: 8px;">LATEST</span>Version 17.0.2.0.0</summary>
+      <p style="font-size: 14px; line-height: 1.7; color: #4b5563; margin: 12px 0 0 0;">
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>Paid orders are confirmed in Odoo from their BigCommerce status. Cancelled orders are cancelled.<br/>
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>Dashboard sales trends show the right numbers.<br/>
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>Product import and customer export no longer stop on one bad record.<br/>
+        <i class="fa fa-check" style="color: #16a34a; margin-right: 8px;"></i>The AI assistant chat scrolls to the newest answer.
       </p>
-    </div>
-
-    <!-- ===== World map with pins baked in (single JPEG - survives Odoo's CSS sanitizer
-                 because there's no positioning logic, just a static image) ===== -->
-    <div style="max-width: 1600px; margin: 0 auto 48px auto;">
-      <img src="world_map_with_pins.jpg" alt="Office locations across 5 countries" style="width: 100%; height: auto; display: block; border-radius: 12px;"/>
-    </div>
-
-    <!-- ===== Global Offices grid (5 address cards, 3-2 layout) ===== -->
-    <div style="max-width: 1600px; margin: 0 auto 48px auto;">
-
-      <div class="row" style="margin: 0;">
-
-        <!-- USA -->
-        <div class="col-md-4" style="padding: 12px;">
-          <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 22px; min-height: 200px">
-            <div style="margin-bottom: 14px;">
-              <img src="flag_us.png" alt="" style="width: 32px; height: 32px; border-radius: 50%; vertical-align: middle; margin-right: 12px;"/>
-              <div style="display: inline-block; vertical-align: middle;">
-                <div style="font-size: 11px; color: #6b7280; font-weight: 700; letter-spacing: 1.5px;">UNITED STATES</div>
-                <div style="font-size: 17px; font-weight: 800; color: #0c0b1d;">San Francisco</div>
-              </div>
-            </div>
-            <div style="font-size: 13px; color: #4b5563; line-height: 1.65;">
-              Transform Digital LLC<br/>
-              44 Montgomery Street, Suite 300<br/>
-              San Francisco, CA 94104
-            </div>
-            <div style="margin-top: 12px;">
-              <a href="tel:+14155940097" style="color: #3d5afe; font-weight: 700; font-size: 13px; text-decoration: none;">
-                <i class="fa fa-phone" style="margin-right: 6px;"></i>+1 (415) 594-0097
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- UK -->
-        <div class="col-md-4" style="padding: 12px;">
-          <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 22px; min-height: 200px">
-            <div style="margin-bottom: 14px;">
-              <img src="flag_uk.png" alt="" style="width: 32px; height: 32px; border-radius: 50%; vertical-align: middle; margin-right: 12px;"/>
-              <div style="display: inline-block; vertical-align: middle;">
-                <div style="font-size: 11px; color: #6b7280; font-weight: 700; letter-spacing: 1.5px;">UNITED KINGDOM</div>
-                <div style="font-size: 17px; font-weight: 800; color: #0c0b1d;">Coventry</div>
-              </div>
-            </div>
-            <div style="font-size: 13px; color: #4b5563; line-height: 1.65;">
-              30 Charter Avenue<br/>
-              Coventry CV4 8GE<br/>
-              United Kingdom
-            </div>
-          </div>
-        </div>
-
-        <!-- UAE -->
-        <div class="col-md-4" style="padding: 12px;">
-          <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 22px; min-height: 200px">
-            <div style="margin-bottom: 14px;">
-              <img src="flag_ae.png" alt="" style="width: 32px; height: 32px; border-radius: 50%; vertical-align: middle; margin-right: 12px;"/>
-              <div style="display: inline-block; vertical-align: middle;">
-                <div style="font-size: 11px; color: #6b7280; font-weight: 700; letter-spacing: 1.5px;">UNITED ARAB EMIRATES</div>
-                <div style="font-size: 17px; font-weight: 800; color: #0c0b1d;">Dubai</div>
-              </div>
-            </div>
-            <div style="font-size: 13px; color: #4b5563; line-height: 1.65;">
-              Unit No: 729, DMCC Business Centre<br/>
-              Level 1, Jewellery &amp; Gemplex 3<br/>
-              Dubai, United Arab Emirates
-            </div>
-          </div>
-        </div>
-
-        <!-- India -->
-        <div class="col-md-4" style="padding: 12px;">
-          <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 22px; min-height: 200px">
-            <div style="margin-bottom: 14px;">
-              <img src="flag_in.png" alt="" style="width: 32px; height: 32px; border-radius: 50%; vertical-align: middle; margin-right: 12px;"/>
-              <div style="display: inline-block; vertical-align: middle;">
-                <div style="font-size: 11px; color: #6b7280; font-weight: 700; letter-spacing: 1.5px;">INDIA</div>
-                <div style="font-size: 17px; font-weight: 800; color: #0c0b1d;">Noida</div>
-              </div>
-            </div>
-            <div style="font-size: 13px; color: #4b5563; line-height: 1.65;">
-              715, Astralis, Supernova<br/>
-              Sector 94, Noida, Delhi NCR<br/>
-              India 201301
-            </div>
-          </div>
-        </div>
-
-        <!-- Qatar -->
-        <div class="col-md-4" style="padding: 12px;">
-          <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 22px; min-height: 200px">
-            <div style="margin-bottom: 14px;">
-              <img src="flag_qa.png" alt="" style="width: 32px; height: 32px; border-radius: 50%; vertical-align: middle; margin-right: 12px;"/>
-              <div style="display: inline-block; vertical-align: middle;">
-                <div style="font-size: 11px; color: #6b7280; font-weight: 700; letter-spacing: 1.5px;">QATAR</div>
-                <div style="font-size: 17px; font-weight: 800; color: #0c0b1d;">Doha</div>
-              </div>
-            </div>
-            <div style="font-size: 13px; color: #4b5563; line-height: 1.65;">
-              B-ring road zone 25<br/>
-              Bin Dirham Plaza, Building 113<br/>
-              Street 220, 5th floor, Office 510<br/>
-              Doha, Qatar
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- ===== 3-column contact strip - designed cards with icons ===== -->
-    <div style="max-width: 1100px; margin: 0 auto;">
-      <div class="row" style="margin: 0;">
-
-        <!-- Support card -->
-        <div class="col-md-4" style="padding: 14px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 16px; padding: 32px 24px; text-align: center">
-            <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-              <i class="fa fa-life-ring" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-            </div>
-            <h3 style="font-size: 20px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">Support</h3>
-            <p style="font-size: 14px; color: #6b7280; margin: 0 0 18px 0; line-height: 1.55;">Our friendly team is here to help.</p>
-            <a href="mailto:sales@sdlccorp.com" style="display: inline-block; background-color: #ffffff; color: #3d5afe; padding: 10px 20px; border: 1px solid #c9d4ff; border-radius: 30px; font-size: 14px; font-weight: 700; text-decoration: none;">
-              <i class="fa fa-envelope" style="margin-right: 6px;"></i>sales@sdlccorp.com
-            </a>
-          </div>
-        </div>
-
-        <!-- Sales card -->
-        <div class="col-md-4" style="padding: 14px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 16px; padding: 32px 24px; text-align: center">
-            <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-              <i class="fa fa-comments" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-            </div>
-            <h3 style="font-size: 20px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">Sales</h3>
-            <p style="font-size: 14px; color: #6b7280; margin: 0 0 18px 0; line-height: 1.55;">Questions or queries? Get in touch!</p>
-            <a href="mailto:sales@sdlccorp.com" style="display: inline-block; background-color: #ffffff; color: #3d5afe; padding: 10px 20px; border: 1px solid #c9d4ff; border-radius: 30px; font-size: 14px; font-weight: 700; text-decoration: none;">
-              <i class="fa fa-envelope" style="margin-right: 6px;"></i>sales@sdlccorp.com
-            </a>
-          </div>
-        </div>
-
-        <!-- Phone card -->
-        <div class="col-md-4" style="padding: 14px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 16px; padding: 32px 24px; text-align: center">
-            <div style="width: 80px; height: 80px; margin: 0 auto 16px auto; background-color: #eef3ff; border-radius: 50%; line-height: 80px;">
-              <i class="fa fa-phone" style="color: #3d5afe; font-size: 34px; vertical-align: middle;"></i>
-            </div>
-            <h3 style="font-size: 20px; font-weight: 800; color: #0c0b1d; margin: 0 0 8px 0;">Phone</h3>
-            <p style="font-size: 14px; color: #6b7280; margin: 0 0 18px 0; line-height: 1.55;">Mon-Fri from 9am to 6:30pm.</p>
-            <a href="tel:+14155940097" style="display: inline-block; background-color: #ffffff; color: #3d5afe; padding: 10px 20px; border: 1px solid #c9d4ff; border-radius: 30px; font-size: 14px; font-weight: 700; text-decoration: none;">
-              <i class="fa fa-phone" style="margin-right: 6px;"></i>+1 (415) 594-0097
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
+    </details>
   </div>
 
-
-  <!-- ============================================================
-       SECTION 7: SCREENSHOTS - Visual gallery (3 GIFs + 7 images)
-       Reached via the "Screenshots" nav anchor (#features kept as ID).
-
-       Layout: 1 hero GIF (full width) + 2 GIFs side-by-side  +
-       3 screenshots (3-col row) + 4 screenshots (4-col row)
-       = 10 total media items, with size variation for visual rhythm.
-
-       FILES NEEDED in description folder:
-
-       3 animated GIFs you need to create/export:
-         - demo_dashboard.gif  (suggested: dashboard tour, hero clip)
-         - demo_orders.gif     (suggested: order syncing in real-time)
-         - demo_sync.gif       (suggested: inventory or status sync clip)
-
-       7 PNG screenshots (you already have these):
-         - Dashboard.png, Orders.png, Inventory.png, Customers.png
-         - coupons.png, cancelled_orders.png, sync_reports.png
-
-       PLACEHOLDERS / VERIFY:
-         - GIF filenames are placeholders - name your exports to match
-           or update the src= values to your filenames.
-         - Keep each GIF under 2MB; Odoo apps store renders inline so
-           heavy GIFs slow the whole description page.
-         - Captions can be edited to match what each clip/image shows.
-       ============================================================ -->
-
-  <div id="features" style="background-color: #ffffff; padding: 72px 24px; scroll-margin-top: 120px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- ===== Header (standardized: eyebrow + h2 + subtitle, centered) ===== -->
-    <div class="text-center" style="max-width: 760px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">SCREENSHOTS</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        See <span style="color: #3d5afe;">BigCommerce Odoo Connector</span> in Action
-      </h2>
-      <p style="font-size: 16px; color: #6b7280; margin: 0; line-height: 1.65;">
-        Live demos and product screenshots from real production stores. Every feature, every screen, captured.
-      </p>
+  <div id="bc-faq" style="margin-bottom: 64px;">
+    <p class="text-center" style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3d5afe; margin: 0 0 6px 0;">FAQ</p>
+    <h2 class="text-center" style="font-size: 32px; font-weight: 800; color: #0c0b1d; margin: 0 0 28px 0;">Questions buyers ask first</h2>
+    <div class="row g-3">
+      <div class="col-12 col-lg-6">
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">What do I need in BigCommerce?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">A store-level API account. Set Products, Orders, Customers, Information &amp; Settings and Store Inventory to "modify". Then copy the access token and the store hash.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">Do I need Odoo Website or eCommerce?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">No. It uses Sales, Inventory, Invoicing, Contacts, Delivery and Discuss. Your shop stays on BigCommerce.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">Could an order come in twice?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">No. Each BigCommerce order is tied to one Odoo sales order. Every later sync updates that same order.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">What about guest checkout orders?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">Odoo looks for a contact with the same e-mail. If there is none, it creates one from the billing name, e-mail and phone.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">What if a product is not in Odoo yet?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">The order still comes in. Odoo adds a placeholder product with the item's name and SKU, so you can fix it later.</p>
+        </details>
+      </div>
+      <div class="col-12 col-lg-6">
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">Is it real-time?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">Close to it. Store events arrive at once and are handled within 5 minutes. Scheduled syncs run as well.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">Does it change order status in BigCommerce?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">No. Order status in BigCommerce stays as it is.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">How many orders does one sync bring in?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">Up to 50 per run. You can change this number on the connector.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">How are taxes and currencies handled?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">Prices come from the BigCommerce order. Taxes come from your Odoo products, so set them up to match your store.</p>
+        </details>
+        <details style="border: 1px solid #d6dce8; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px;">
+          <summary style="font-size: 16px; font-weight: 700; color: #0c0b1d;">Can I connect several stores?</summary>
+          <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin: 10px 0 0 0;">Yes. Add one connector per store. Each has its own settings, warehouse and stock source.</p>
+        </details>
+      </div>
     </div>
-
-    <!-- =========== ANIMATED DEMOS (3 GIFs) =========== -->
-    <div style="max-width: 1200px; margin: 0 auto 56px auto;">
-
-      <!-- Eyebrow label -->
-      <div class="text-center" style="margin-bottom: 22px;">
-        <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px;">LIVE DEMOS</div>
-      </div>
-
-      <!-- GIF 1: Hero (full width) -->
-      <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 14px; padding: 14px; margin-bottom: 18px">
-        <img src="Dashboard.png" alt="Dashboard demo" style="width: 100%; height: auto; display: block; border-radius: 8px;"/>
-        <div style="padding: 14px 6px 4px 6px;">
-          <div style="display: inline-block; background-color: #3d5afe; color: #ffffff; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; padding: 3px 8px; border-radius: 10px; margin-right: 10px; vertical-align: middle;">FEATURED</div>
-          <h3 style="display: inline-block; vertical-align: middle; font-size: 19px; font-weight: 800; color: #0c0b1d; margin: 0;">
-            Real-time Dashboard <span style="color: #3d5afe;">Sync</span>
-          </h3>
-        </div>
-      </div>
-
-      <!-- GIFs 2 & 3 side-by-side -->
-      <div class="row" style="margin: 0;">
-        <div class="col-md-6" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 14px; padding: 14px">
-            <img src="Orders.png" alt="Order sync demo" style="width: 100%; height: auto; display: block; border-radius: 8px;"/>
-            <div style="padding: 14px 6px 4px 6px;">
-              <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0;">
-                Order Flow <span style="color: #3d5afe;">in Real-time</span>
-              </h3>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 14px; padding: 14px">
-            <img src="Cancelled orders.png" alt="Sync animation" style="width: 100%; height: auto; display: block; border-radius: 8px;"/>
-            <div style="padding: 14px 6px 4px 6px;">
-              <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0;">
-                Inventory <span style="color: #3d5afe;">Updates</span>
-              </h3>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- =========== STATIC SCREENSHOTS (7 images) =========== -->
-    <div style="max-width: 1200px; margin: 0 auto;">
-
-      <!-- Eyebrow label -->
-      <div class="text-center" style="margin-bottom: 22px;">
-        <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px;">SCREENSHOTS</div>
-      </div>
-
-      <!-- Row 1: 3 cards (col-md-4 each) -->
-      <div class="row" style="margin: 0 0 6px 0;">
-        <div class="col-md-4" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="Dashboard.png" alt="Sync Dashboard" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 14px; font-weight: 700; color: #0c0b1d;">Sync Dashboard</div>
-          </div>
-        </div>
-        <div class="col-md-4" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="Orders.png" alt="Order Management" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 14px; font-weight: 700; color: #0c0b1d;">Order Management</div>
-          </div>
-        </div>
-        <div class="col-md-4" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="Inventory.png" alt="Inventory Sync" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 14px; font-weight: 700; color: #0c0b1d;">Inventory Sync</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Row 2: 4 cards (col-md-3 each) -->
-      <div class="row" style="margin: 0;">
-        <div class="col-md-3" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="Customers.png" alt="Customer Records" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 13px; font-weight: 700; color: #0c0b1d;">Customer Records</div>
-          </div>
-        </div>
-        <div class="col-md-3" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="coupons.png" alt="Coupons" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 13px; font-weight: 700; color: #0c0b1d;">Coupons &amp; Discounts</div>
-          </div>
-        </div>
-        <div class="col-md-3" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="Cancelled orders.png" alt="Cancelled Orders" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 13px; font-weight: 700; color: #0c0b1d;">Cancellations</div>
-          </div>
-        </div>
-        <div class="col-md-3" style="padding: 9px;">
-          <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 12px; padding: 12px">
-            <img src="Sync reports.png" alt="Sync Reports" style="width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: 12px;"/>
-            <div style="text-align: center; font-size: 13px; font-weight: 700; color: #0c0b1d;">Sync Reports</div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
   </div>
 
-
-  <!-- ============================================================
-       NEW SECTION: TESTIMONIALS - customer voices
-       Sits between Screenshots and FAQs.
-       FILES NEEDED: quote.png, star.png (already generated)
-
-       PLACEHOLDERS / VERIFY:
-         - All three quotes are anonymized placeholder testimonials.
-           Replace with real ones (with named customer + company)
-           before publishing if possible. The disclaimer at the
-           bottom acknowledges anonymization while you collect.
-       ============================================================ -->
-
-  <div style="background-color: #ffffff; padding: 72px 24px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <div class="text-center" style="max-width: 760px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">CUSTOMER VOICES</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        What buyers say after going live
-      </h2>
-    </div>
-
-    <div class="row" style="max-width: 1200px; margin: 0 auto;">
-
-      <!-- Testimonial 1 -->
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 14px; padding: 28px">
-          <img src="quote.png" alt="" style="width: 36px; height: 36px; margin-bottom: 16px;"/>
-          <p style="font-size: 15px; color: #374151; line-height: 1.7; margin: 0 0 22px 0;">
-            We had three plugins fail before this one. SDLC's team was on a call Day 1, and we were live within a week. Inventory hasn't been off by a single unit since.
-          </p>
-          <div style="margin-bottom: 14px;">
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px;"/>
-          </div>
-          <div style="font-size: 14px; font-weight: 800; color: #0c0b1d;">Operations Director</div>
-          <div style="font-size: 13px; color: #6b7280;">Mid-market apparel brand</div>
-        </div>
+  <div id="bc-support" style="background-color: #3d5afe; border-radius: 20px; padding: 44px 24px;">
+    <div class="row g-4 align-items-center">
+      <div class="col-12 col-lg-8">
+        <p style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #c7d2fe; margin: 0 0 8px 0;">SUPPORT</p>
+        <h2 style="font-size: 30px; font-weight: 800; color: #ffffff; margin: 0 0 10px 0;">Not sure it fits your store? Ask us.</h2>
+        <p style="font-size: 16px; line-height: 1.6; color: #e0e7ff; margin: 0;">Before you buy, we answer questions about your setup. After you buy, the team that built the connector helps you install and adapt it.</p>
       </div>
-
-      <!-- Testimonial 2 -->
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 14px; padding: 28px">
-          <img src="quote.png" alt="" style="width: 36px; height: 36px; margin-bottom: 16px;"/>
-          <p style="font-size: 15px; color: #374151; line-height: 1.7; margin: 0 0 22px 0;">
-            The Sync Reports view alone is worth the license. We can spot any failed sync in seconds and re-trigger from a single screen. No more end-of-day reconciliation.
-          </p>
-          <div style="margin-bottom: 14px;">
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px;"/>
-          </div>
-          <div style="font-size: 14px; font-weight: 800; color: #0c0b1d;">Head of E-Commerce</div>
-          <div style="font-size: 13px; color: #6b7280;">Specialty foods retailer</div>
-        </div>
+      <div class="col-12 col-lg-4 text-lg-end">
+        <a href="mailto:support@sdlccorp.com?subject=BigCommerce%20Connector%20for%20Odoo%2017%20-%20Support" style="display: inline-block; background-color: #ffffff; color: #3d5afe; border-radius: 999px; padding: 14px 28px; font-size: 16px; font-weight: 800; text-decoration: none;">
+          <i class="fa fa-envelope" style="margin-right: 8px;"></i>support@sdlccorp.com
+        </a>
       </div>
-
-      <!-- Testimonial 3 -->
-      <div class="col-md-4" style="padding: 14px;">
-        <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-radius: 14px; padding: 28px">
-          <img src="quote.png" alt="" style="width: 36px; height: 36px; margin-bottom: 16px;"/>
-          <p style="font-size: 15px; color: #374151; line-height: 1.7; margin: 0 0 22px 0;">
-            We run four BigCommerce stores against one Odoo instance. Each one keeps its own catalog and customers cleanly. Could not have built this in-house for the price.
-          </p>
-          <div style="margin-bottom: 14px;">
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px; margin-right: 2px;"/>
-            <img src="star.png" alt="" style="height: 14px;"/>
-          </div>
-          <div style="font-size: 14px; font-weight: 800; color: #0c0b1d;">CTO</div>
-          <div style="font-size: 13px; color: #6b7280;">Multi-brand retail group</div>
-        </div>
-      </div>
-
     </div>
-
-    <div class="text-center" style="margin-top: 24px;">
-      <p style="font-size: 12px; color: #9ca3af; margin: 0;">
-        Quotes anonymized at customer request. Verified references available on a discovery call.
-      </p>
-    </div>
-
   </div>
 
-
-  <!-- ============================================================
-       SECTION 8: FAQs  - Common pre-purchase questions
-       Reached via the "FAQs" nav anchor (#faqs).
-
-       PLACEHOLDERS / VERIFY:
-         - Each Q&A - adjust to your actual policies (refund window,
-           support duration, supported versions). My copy reflects
-           the Section-2 promises (10 hrs implementation, etc.).
-       ============================================================ -->
-
-  <div id="faqs" style="background-color: #f9fafb; padding: 72px 24px; scroll-margin-top: 120px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- Header -->
-    <div class="text-center" style="max-width: 720px; margin: 0 auto 40px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">FAQs</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Questions buyers ask us most.
-      </h2>
-      <p style="font-size: 15px; color: #6b7280; margin: 0; line-height: 1.6;">
-        Don't see yours? Email us at <a href="mailto:sales@sdlccorp.com" style="color: #3d5afe; font-weight: 700; text-decoration: none;">sales@sdlccorp.com</a> and we'll get back same business day.
-      </p>
+  <div style="margin-top: 24px;">
+    <div style="background-color: #0C4359; border-radius: 20px; padding: 30px; color: #D3E5EC;">
+      <div class="row g-4 align-items-center">
+        <div class="col-12">
+          <p style="margin: 0 0 8px; font-size: 22px; font-weight: 700; color: #FFFFFF;">SDLC Corp</p>
+          <p style="margin: 0 0 12px; font-size: 15px; line-height: 1.6; color: #D3E5EC;">Odoo implementation and product engineering. We support what we publish: write to <a href="mailto:support@sdlccorp.com" style="color: #FFFFFF; font-weight: 700; text-decoration: underline;">support@sdlccorp.com</a>.</p>
+          <span class="d-inline-block" style="background-color: #E0B25E; color: #0C4359; border-radius: 999px; padding: 5px 12px; font-size: 12.5px; font-weight: 700;"><i class="fa fa-certificate"></i>&nbsp; Official Odoo Partner</span>
+        </div>
+      </div>
+      <hr style="border-top: 1px solid #1F6382; margin: 22px 0 16px;"/>
+      <p style="margin: 0; font-size: 13px; color: #A9C7D3;">BigCommerce Connector for Odoo 17.0: orders, products, customers and inventory sync with BigCommerce &middot; Licensed under OPL-1 (Odoo Proprietary License) &middot; &copy; SDLC Corp</p>
     </div>
-
-    <!-- FAQ list (single column, stacked) -->
-    <div style="max-width: 880px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 8px 32px">
-
-      <!-- FAQ 1 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>Which Odoo versions are supported?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          Odoo 16, 17, and 18 - both Community and Enterprise editions. The connector is tested against fresh installs and common module combinations before each release.
-        </p>
-      </div>
-
-      <!-- FAQ 2 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>What do I need on the BigCommerce side to connect?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          Just a BigCommerce store and an API account (Store API Token). The connector uses the official BigCommerce V2/V3 REST APIs, so it works with every BigCommerce plan - Standard, Plus, Pro, and Enterprise - with no extra apps to install on your storefront and no theme changes required.
-        </p>
-      </div>
-
-      <!-- FAQ 3 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>Is the sync real-time, or scheduled?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          Both. Orders and inventory sync via BigCommerce webhooks (near-instant). A cron-based fallback runs on a schedule you control, so any record missed by a webhook is reconciled automatically. You can also trigger a manual full sync from the dashboard.
-        </p>
-      </div>
-
-      <!-- FAQ 4 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>Can I connect multiple BigCommerce stores to one Odoo?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          Yes. Add as many stores as you need. Each one keeps its own catalog, customers, orders, and currency settings inside Odoo, while sharing your single Odoo backend for fulfillment, accounting, and reporting.
-        </p>
-      </div>
-
-      <!-- FAQ 5 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>What happens if a sync fails?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          Failures are logged in the Sync Reports view with full error context - the request payload, the response, and a stack trace if applicable. Most can be re-triggered with a single click. For repeated failures, you can configure email or Slack alerts so your team is notified within minutes.
-        </p>
-      </div>
-
-      <!-- FAQ 6 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>Is implementation help included?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          Yes. Every purchase includes <strong>10 hours of expert-led implementation</strong> (valued at US $500) - covering installation, configuration, field mapping, sync rules, and a guided first end-to-end test against your live store.
-        </p>
-      </div>
-
-      <!-- FAQ 7 -->
-      <div style="border-bottom: 1px solid #f3f4f6; padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>What about ongoing support?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          90 days of email support is included with every license - bug fixes, configuration questions, and sync diagnostics. Extended support and SLA-backed plans are available; reach out to <a href="mailto:sales@sdlccorp.com" style="color: #3d5afe; font-weight: 700; text-decoration: none;">sales@sdlccorp.com</a> for pricing.
-        </p>
-      </div>
-
-      <!-- FAQ 8 -->
-      <div style="padding: 22px 0;">
-        <h3 style="font-size: 17px; font-weight: 800; color: #0c0b1d; margin: 0 0 10px 0; line-height: 1.4;">
-          <i class="fa fa-question-circle" style="color: #3d5afe; margin-right: 10px;"></i>What's your refund policy?
-        </h3>
-        <p style="font-size: 14px; color: #4b5563; margin: 0 0 0 28px; line-height: 1.7;">
-          We follow the standard Odoo Apps Store policy: refunds are available within 30 days of purchase if the connector cannot be made to work in your environment. Reach out to support and we'll either resolve the issue or process the refund - whichever you prefer.
-        </p>
-      </div>
-
-    </div>
-
   </div>
 
-
-  <!-- ============================================================
-       SECTION 9: RELEASES - Version changelog
-       Reached via the "Releases" nav anchor (#releases).
-
-       PLACEHOLDERS / REPLACE WITH YOUR ACTUAL HISTORY:
-         - All version numbers, dates, and "what's new" bullets are
-           placeholders. Replace with your real release history before
-           publishing. Most active sellers show their last 4-6 releases.
-         - Newest release goes at the TOP, with the [Latest] badge.
-       ============================================================ -->
-
-  <div id="releases" style="background-color: #ffffff; padding: 72px 24px; scroll-margin-top: 120px;  background-image: url(pattern_dots.png); background-repeat: repeat;">
-
-    <!-- Header -->
-    <div class="text-center" style="max-width: 720px; margin: 0 auto 48px auto;">
-      <div style="color: #3d5afe; font-size: 12px; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 10px;">RELEASES</div>
-      <h2 style="font-size: 34px; font-weight: 800; color: #0c0b1d; margin: 0 0 14px 0; line-height: 1.25;">
-        Actively maintained. Steadily improved.
-      </h2>
-      <p style="font-size: 15px; color: #6b7280; margin: 0; line-height: 1.6;">
-        Every release goes through full regression against Odoo CE and EE.
-      </p>
-    </div>
-
-    <!-- Releases list -->
-    <div style="max-width: 1300px; margin: 0 auto;">
-
-      <!-- ===== Release: Latest (v3.0.0) ===== -->
-      <div style="background-color: #f4f7ff; border: 1px solid #e4eaff; border-left: 4px solid #3d5afe; border-radius: 12px; padding: 24px 28px; margin-bottom: 18px;">
-        <div class="row" style="margin: 0;">
-          <div class="col-md-3" style="padding: 0 16px 0 0;">
-            <div style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin-bottom: 4px;">v3.0.0</div>
-            <div style="font-size: 13px; color: #6b7280; margin-bottom: 10px;">Released 2026-04-15</div>
-            <span style="display: inline-block; background-color: #3d5afe; color: #ffffff; font-size: 11px; font-weight: 800; letter-spacing: 1px; padding: 4px 10px; border-radius: 12px;">LATEST</span>
-          </div>
-          <div class="col-md-9" style="padding: 0 0 0 16px;">
-            <div style="font-size: 13px; color: #3d5afe; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px;">WHAT'S NEW</div>
-            <div style="font-size: 14px; color: #374151; line-height: 1.8;">
-              <div><i class="fa fa-magic" style="color: #3d5afe; margin-right: 10px;"></i>Built-in AI: sales &amp; inventory insights, product content assistant, and chatbot</div>
-              <div><i class="fa fa-bolt" style="color: #3d5afe; margin-right: 10px;"></i>Webhook-based real-time sync architecture</div>
-              <div><i class="fa fa-cubes" style="color: #3d5afe; margin-right: 10px;"></i>Multi-warehouse inventory mapping</div>
-              <div><i class="fa fa-tachometer" style="color: #3d5afe; margin-right: 10px;"></i>Catalog sync up to 5x faster on large stores</div>
-              <div><i class="fa fa-bug" style="color: #3d5afe; margin-right: 10px;"></i>Fixes for variant pricing edge cases</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== Release: v2.5.0 ===== -->
-      <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 18px">
-        <div class="row" style="margin: 0;">
-          <div class="col-md-3" style="padding: 0 16px 0 0;">
-            <div style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin-bottom: 4px;">v2.5.0</div>
-            <div style="font-size: 13px; color: #6b7280;">Released 2025-09-10</div>
-          </div>
-          <div class="col-md-9" style="padding: 0 0 0 16px;">
-            <div style="font-size: 13px; color: #3d5afe; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px;">WHAT'S NEW</div>
-            <div style="font-size: 14px; color: #374151; line-height: 1.8;">
-              <div><i class="fa fa-list-alt" style="color: #3d5afe; margin-right: 10px;"></i>Sync Reports view redesigned with full error context</div>
-              <div><i class="fa fa-refresh" style="color: #3d5afe; margin-right: 10px;"></i>Bulk re-trigger of failed records from the logs</div>
-              <div><i class="fa fa-check-square-o" style="color: #3d5afe; margin-right: 10px;"></i>Full support for BigCommerce V3 Catalog API</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== Release: v2.0.0 ===== -->
-      <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 18px">
-        <div class="row" style="margin: 0;">
-          <div class="col-md-3" style="padding: 0 16px 0 0;">
-            <div style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin-bottom: 4px;">v2.0.0</div>
-            <div style="font-size: 13px; color: #6b7280;">Released 2024-11-22</div>
-          </div>
-          <div class="col-md-9" style="padding: 0 0 0 16px;">
-            <div style="font-size: 13px; color: #3d5afe; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px;">WHAT'S NEW</div>
-            <div style="font-size: 14px; color: #374151; line-height: 1.8;">
-              <div><i class="fa fa-plus-circle" style="color: #3d5afe; margin-right: 10px;"></i>Odoo 17 support (CE + EE)</div>
-              <div><i class="fa fa-undo" style="color: #3d5afe; margin-right: 10px;"></i>Refund sync (BigCommerce &rarr; Odoo)</div>
-              <div><i class="fa fa-tag" style="color: #3d5afe; margin-right: 10px;"></i>Coupon mapping rebuilt on Odoo's promotion engine</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== Release: v1.5.0 ===== -->
-      <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 18px">
-        <div class="row" style="margin: 0;">
-          <div class="col-md-3" style="padding: 0 16px 0 0;">
-            <div style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin-bottom: 4px;">v1.5.0</div>
-            <div style="font-size: 13px; color: #6b7280;">Released 2023-08-14</div>
-          </div>
-          <div class="col-md-9" style="padding: 0 0 0 16px;">
-            <div style="font-size: 13px; color: #3d5afe; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px;">WHAT'S NEW</div>
-            <div style="font-size: 14px; color: #374151; line-height: 1.8;">
-              <div><i class="fa fa-globe" style="color: #3d5afe; margin-right: 10px;"></i>Multi-store support - connect many BigCommerce stores to one Odoo</div>
-              <div><i class="fa fa-times-circle" style="color: #3d5afe; margin-right: 10px;"></i>Cancelled order handling with automatic stock returns</div>
-              <div><i class="fa fa-check-square-o" style="color: #3d5afe; margin-right: 10px;"></i>Brands &amp; category tree mapping between BigCommerce and Odoo</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== Release: v1.0.0 (Initial) ===== -->
-      <div style="background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 18px">
-        <div class="row" style="margin: 0;">
-          <div class="col-md-3" style="padding: 0 16px 0 0;">
-            <div style="font-size: 22px; font-weight: 800; color: #0c0b1d; margin-bottom: 4px;">v1.0.0</div>
-            <div style="font-size: 13px; color: #6b7280;">Released 2022-03-30</div>
-          </div>
-          <div class="col-md-9" style="padding: 0 0 0 16px;">
-            <div style="font-size: 13px; color: #3d5afe; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px;">WHAT'S NEW</div>
-            <div style="font-size: 14px; color: #374151; line-height: 1.8;">
-              <div><i class="fa fa-flag" style="color: #3d5afe; margin-right: 10px;"></i>Initial public release on the Odoo Apps Store</div>
-              <div><i class="fa fa-exchange" style="color: #3d5afe; margin-right: 10px;"></i>Order, customer, product, and inventory sync</div>
-              <div><i class="fa fa-cogs" style="color: #3d5afe; margin-right: 10px;"></i>Configuration wizard with field mapping</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Footnote -->
-    <div class="text-center" style="margin-top: 32px;">
-      <p style="font-size: 13px; color: #6b7280; margin: 0;">
-        Full release history is also available on the <strong>Versions</strong> tab of this app's Odoo store page.
-      </p>
-    </div>
-
-  </div>
-
-
-
-
-</div>
-
-</body>
-</html>
+</section>
