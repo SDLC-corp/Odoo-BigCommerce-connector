@@ -2,7 +2,7 @@
 {
     "version": "16.0.2.0.0",
     "name": "BigCommerce Connector for Odoo",
-    "summary": "Connect your BigCommerce store with Odoo ERP. Sync products, orders, inventory, and customers in real time.",
+    "summary": "BigCommerce Odoo integration (Big Commerce connector): orders, products and customers flow into Odoo, paid orders are confirmed, and stock stays in step with your store.",
     "description": """
     BigCommerce Connector
     =====================
@@ -52,9 +52,9 @@
     "author": "SDLC Corp",
     "maintainer": "SDLC Corp",
     "website": "https://sdlccorp.com/products/bigcommerce-odoo-connector/",
-    "support": "sales@sdlccorp.com",
+    "support": "support@sdlccorp.com",
     "license": "OPL-1",
-    "price": 19.99,
+    "price": 149.00,
     "currency": "USD",
     "depends": [
         "base",
